@@ -1,149 +1,29 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "news": [
     {
       "source": "Google News Global",
-      "title": "建議記憶體從 64GB 降到 16GB《餘燼重生之都》台灣列入 Alpha 測試地區 - Ludens Media",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdmpXQWpTTmtRRy1jM0tCdGFNXzRxNzVxQkFNeUtQblZGa3VEbmRDUmg0STZkTE1SZWdmUFVwRXh1TVo1OVFVOVRqdDR1N09vQndaaUpKOWtYR01NdjA1Z2d5WUdLTjVBanY2M3BRZFJ6MXI2a1FHazJFQQ?oc=5",
-      "summary": "建議記憶體從 64GB 降到 16GB《餘燼重生之都》台灣列入 Alpha 測試地區 Ludens Media",
-      "published": "Sat, 28 Nov 2026 23:13:00 GMT",
-      "display_time": "11/28 23:13"
+      "title": "伊朗偷用星鏈打美軍！馬斯克怒炒2高層五角大廈出低價濫用高價方案- 國際 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQ2pXZWM3OTdiclMxaXJaVGJjbGd0c2FhV3hpWU1KQXYzVUVsUHRuVmhrV3ZmdjcyYWd6N09MQzZBbUpfQkxxQnROSFU5S1pQQzJobF9MaDlFVlNMMWRJ?oc=5",
+      "summary": "伊朗偷用星鏈打美軍！馬斯克怒炒2高層五角大廈出低價濫用高價方案- 國際 工商時報 聞伊用星鏈打美軍 馬斯克炒SpaceX高管 UDN 美媒：伊朗曾在攻擊美軍行動中使用星鏈 Rti 中央廣播電臺 馬斯克震怒！伊朗曾用星鏈協助攻擊美軍，為何不乾脆關掉當地 Starlink？ 動區動趨 民主黨高官：馬斯克必須就「伊朗使用星鏈」一事作出解釋 富途牛牛",
+      "published": "Sun, 29 Nov 2026 08:15:00 GMT",
+      "display_time": "11/29 08:15"
     },
     {
       "source": "Google News Global",
-      "title": "洋流未能翻轉台北小笠原欣幸：沉默螺旋助蔣萬安連任| 國際 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zUG1kelNCVVdyNVo5Zzl2YVBlRzRGZUw2a3BQckN3M3RKRHJ4NG1QM3lHT1ZtbHlwT24wTnR3TkFxMTZKSzNpa0lWSXJnU3F1RDFaanhiY0NTbzhNX2Vj?oc=5",
-      "summary": "洋流未能翻轉台北小笠原欣幸：沉默螺旋助蔣萬安連任| 國際 中央社 CNA 沈伯洋截殺蔣萬安！他神解析：削弱這人氣勢 Yahoo新聞 【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央 報導者The Reporter 2026九合一大選》民進黨奪10縣市創近10年最佳戰績 外媒評沈伯洋敗選仍可能令中國頭疼 財訊 沈伯洋未能攻下台北 外媒看見「洋流」背後的台灣民主力量 自由時報",
-      "published": "Sun, 29 Nov 2026 05:50:00 GMT",
-      "display_time": "11/29 05:50"
+      "title": "外資提款3.5兆元「這2檔」占九成財經專家揭台積電失守2千元的可能下場- 證券 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Tdms1aFgzQzJkaERnbzM0MFF6bEl2eHh5QmFmSXhPUXlrWmNfMHM1bjlYS3BZbExWOWl3MnlqVFBfWllkQzljT3FMUDZWZlFjQ3Y2WEdKVm5DS0xvRzFv?oc=5",
+      "summary": "外資提款3.5兆元「這2檔」占九成財經專家揭台積電失守2千元的可能下場- 證券 工商時報 412萬股民哭了！外資撤離0050達149億、連11週瘋砍 再提款「4檔高股息」25.5億 Yahoo股市 台股利空消化 迎回補買盤 經濟日報 台股上下沖洗歷經大選後 明開盤前3風險 三立新聞 外資今年賣超台股近3.5兆元 台股待 AI 重整進攻節奏 | 經濟日報 LINE TODAY",
+      "published": "Sun, 29 Nov 2026 08:04:00 GMT",
+      "display_time": "11/29 08:04"
     },
     {
       "source": "Google News Global",
-      "title": "馬斯克大發雷霆！伊朗利用星鏈攻擊美軍 SpaceX高層遭解雇 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEV29nc1hsY203c0x0Y2tsTjFWZGxybFN4blNmNmVDOWZyTXlYd0lienUyLTVEZ2Fwd2wtbnFSSlNMMFUxMnlvM3l0UWtDM1dZ0gFWQVVfeXFMUGV2Q1JzQTVpWUstREdTZW04eFZfSWtocFlzSUEyYm9qMHZidTNCMWFCVGtIaEVvMzItM0c1WGtkWm1obW11QzAzc3laVjJwMVFCb2Z1M0E?oc=5",
-      "summary": "馬斯克大發雷霆！伊朗利用星鏈攻擊美軍 SpaceX高層遭解雇 UDN 馬斯克震怒！星鏈遭伊朗用於軍事行動、美軍也違規使用低價星盾服務 鉅亨網 美媒：伊朗曾在攻擊美軍行動中使用星鏈 Rti 中央廣播電臺 伊朗利用星鏈攻擊中東美軍 美無人機用星盾低價方案也惹怒馬斯克 Yahoo新聞 伊朗竟用馬斯克星鏈支援對美軍作戰！華郵爆他震怒解職2主管 為何切不斷內幕曝 自由時報",
-      "published": "Sun, 29 Nov 2026 04:20:05 GMT",
-      "display_time": "11/29 04:20"
-    },
-    {
-      "source": "Google News Global",
-      "title": "道奇牛棚重創！兩冠主力中繼Alex Vesia 12.8億合約轉戰大都會 - Yahoo運動",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOaGhxcUhlX19xSEdPeGxyMlRwYlJkSVZQVjdPMXVtaTc3NERZSEJtOHRqUWZfc3Q1ZG9NSEt3VVdiQ2kweUFxVkhZR19XVzkyTnhnRE1fRFMtQWpEUElWTHV5NTZIRkhmTG5OekVnanc1Z04yZXF1NDBpRDJabUl2dC1ibmtaTjFSMXhyazlVUHhvUXViS0tpcldIakRWUzVZakZMcGZ1MDRhT3Bfb2EtSnhwaFpXYnZJNXEzZGw1d3pfZVlRWFhVczhSRW1LVFJva3lQaU9obzNKLUVqMk9rUXN3SHRGaUd4cXRVRHJXVkhvcHpNaXZ1TzZQV3FPeC1jeHJfNjlkc0N4X1Awel80eWs0YzlqZmpsOUk5NzJmV2w0dUhjU1IzaXpRRXcya2REU3pVd3J5eVB1S2NWdnhZbW0yXzV6VlVTY3dJ?oc=5",
-      "summary": "道奇牛棚重創！兩冠主力中繼Alex Vesia 12.8億合約轉戰大都會 Yahoo運動 MLB》道奇2冠強投正式離隊！簽下2屆塞揚的大都會 砸3年12.8億網羅 自由體育 大都會再出手！Benge傳獲8年長約 再挖道奇左投補強牛棚 TVBS新聞 MLB／大都會再出手！搶下道奇牛棚大將 維西亞3年3900萬美元投奔紐約 UDN 道奇封館前搶留牛棚大將！美媒估身價飆近4倍　3人恐卡關 ETtoday運動雲",
-      "published": "Sun, 29 Nov 2026 01:01:18 GMT",
-      "display_time": "11/29 01:01"
-    },
-    {
-      "source": "Google News Finance",
-      "title": "台股反彈曇花一現？投顧估下週震盪加劇 跌破警戒線恐再探低 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV09yLWcwWmV1eEU3Mm43N3g2ZURxbkVQY0xlTnFVNVFuV2JnNGNyLVJHQ0Q5ckpSU3RTZkRoMHFhdUp2WEp1bVJaMHltd2VLeDRpQUcycHNBRXpCV0o3ZFVIVWJ3eDZnTkF0VFFiZGhOVHM2V05VcG5YcnBBdlFFcHJn?oc=5",
-      "summary": "台股反彈曇花一現？投顧估下週震盪加劇 跌破警戒線恐再探低 壹蘋新聞網",
-      "published": "Sat, 28 Nov 2026 17:00:00 GMT",
-      "display_time": "11/28 17:00"
-    },
-    {
-      "source": "Google News Global",
-      "title": "國安基金選後要收手了？分析師翻20年歷史數據：選後60天上漲機率達75％ 2股力量有望接棒 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxQQXN6U3NSSHVvQnlfS3drZTZEczJmb0wzdzZWTUM5ZksxUE9mNkk4VVlFdExGQlk2N3lMYXIzYXNaaEU2OVBNVldvNEZSSXZJUFZLVXNNQ3FRN3R6anhIbnpXY3lIdVpYUk9acWZTSE15bW4xTUNhNEFfRkJjVXBROFg5TENMT2FNSFRDc05ROHloX3lUTEphTzBuLTYxRWZKbTlrTV9GRGxfU2lzYlBRMXNMcDB6dmxxc0pHT2haZnYxNTBFQmlULUxuNGloWF9mdkZwei1QRWZoRWRmSHVaLW4wWkxzZUhZNmxLRjVpb24wOENRVnV3Y0ZQMHVfY2dfZ29xbHJRUXhSb2otclJlc3dyYXUtMnNWY3VfZnphOVE1UFpENG9TNUg1ZU85WFZfeWdPa0N1NW5sTnFuczB4U21KSHlFTVRYdUJIajRhczBJMjg3cXFReHJLZGdqM3VQOEU3Y2prMVN3em1rNkY5NlRjQmItSFFQQ2ttbDlySmo4Z1c5Y0FrUjlNNm5scnpHSHhHdVZERDhVQmpfUHduemN3Mk1BYUp2ZHoyTGpKNlRUaUR6c3doQjZTcnhPb0RSZzA0ejdiNjlCV0ZDUDNKRXNsRTVhTnBadElZaUNtclJUR1JJaUNCOXNvV0VsS3ZTSkNnUnkzdFFmNGdKZUVhSA?oc=5",
-      "summary": "國安基金選後要收手了？分析師翻20年歷史數據：選後60天上漲機率達75％ 2股力量有望接棒 Yahoo股市 大選後台股準備反攻？財經專家曝後面還有「3考題」 Yahoo股市 選後台股》法人：年底作帳行情 上漲機率較高 自由時報 選後拚台股行情？分析師點名「2大族群」：補漲來了 ETtoday財經雲 歷史經驗…選後上漲機率高 | 經濟日報 LINE TODAY",
-      "published": "Sat, 28 Nov 2026 23:05:30 GMT",
-      "display_time": "11/28 23:05"
-    },
-    {
-      "source": "Google News Global",
-      "title": "台股重返3.9萬點還沒到頂！分析師預告明年首季再創新高 8檔潛力股一次曝光 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxQQ2FyOUhWZ1c1S25QQnlZRWFMaHo2cWZUcEZka2ZtUXVtcGpSWkpENk9Yb2FyaEJLWGRXQ1VQWEtqSUQ2NXUtbUIyQk16Z1FqM1VfTWJZbnJWVGRNQ3pjOURSN0VhcmVIZlhIWDRKWnV0ZzVwczNrZkN0cHMzZHNmTkZxVlFybURZX2k5eHRuY1U1cXV1ZnBpUEdyUDRZOUMzbTF2eEpsNGk1V1luQy1NQkpuUTdqTndabkFGMEE1VWJUdVgxNXFnSFMwVHo5TVpYNXJ5eWNqYnBKMUxwZDJrLTc2RzJFYzhRZnlQV3JqQ3dPUmN4YzFySWotazNWTXRXMTViUDRqby1LQVZ6VkRxNHp0VjFOdjF5QzRiZ05XdXRSVGdzdEVBeG1UclFVcDBPTEdtNV9HMVZSVEdTdl8xeXlDMVNQZXJKOGlNdzk4LV9wTWd3MDhQWG92bGpXVTI1OGxNOHNlUGczMkpuTkxSWDhNQ3JWaGJhdk1yalFDX1N2TW5uWTV6U1BEVHRXTmJpejVCc2FhbDdYUkRjY25hbW43NXZBV2ZHd1lxY25TdnhDYU8tM3VDR24zYW9RWkdzVHdyb1l5MXhGMXdt?oc=5",
-      "summary": "台股重返3.9萬點還沒到頂！分析師預告明年首季再創新高 8檔潛力股一次曝光 Yahoo股市 低點是老天給的恩典！郭哲榮點名這8檔：天亮數錢 Yahoo股市 台股可以買了嗎？分析師點名必買這8檔 經濟日報 感恩節後台股行情可期　近10年12月8度收紅、漲幅2.18％ ETtoday財經雲 謝逸文︱資金輪動聚焦低基期族群- 日報 工商時報",
-      "published": "Sat, 28 Nov 2026 13:15:00 GMT",
-      "display_time": "11/28 13:15"
-    },
-    {
-      "source": "Google News Global",
-      "title": "大盤收紅竟是陷阱？櫃買慘殺1.4%！陳嘉偉揭4大權值股撐盤內幕 下一波風暴更大 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPX3BpYzY2YjlzYlhQMkZtVnFmYXp1MGdmckJ0SWh4LWtELWRCM0dNQTl0bFdYeTB0VkFmTUZ0ZDVYNWd0cXFrZ29SS2Z3NDRPUV9hV3JMR0w5SEhVSFNUbjh5Y0pka2pOZmJTUXQ2QUoyRmJZUEdxQ1J4ODV1OTgyUDV1VEVzLTBobGdaSkhoTmJheGwwRnRFaHRJYnBXOS0zT3lqX1JLTHlfWndjZUlSQXltSmh6emlGMXdIS2hUbW5ZdXdlLWVVdFAtdmRoMGZtenhpRnVXSjZRbmdRZjd6ZjZuQ0F6bjA3eEZMejkwamNBODhfaEJicWwzT1hxSWotWGJFTEM0cUNKYW4xN2syTDJhV2JlcllCY2VvN0ZzNHhNeXAyWTc2UHN5bElSTHZNaVRZeU14SjJGXzBYU3M4UkplR0RqY25VLTlwb0oyRnd5QlNZeHR4UHA3Y0VhekNNQXE2U2ZMQ3R4R1Jaam9VY2s4cWVIMndfMWxIN3pQWmRaazg2VGk2S0pnZTdfRmJT?oc=5",
-      "summary": "大盤收紅竟是陷阱？櫃買慘殺1.4%！陳嘉偉揭4大權值股撐盤內幕 下一波風暴更大 Yahoo股市 【Follow法人】外資提款台積電189億元 永豐金等3金釵、中華電也同步遭甩賣 Yahoo股市 本土資金力抗外資賣壓 台股週線大漲逾3200點 Rti 中央廣播電臺 外資連10賣！ 一文看進出前10大　調節4檔金控股 ETtoday財經雲 選前股市行情波動 台股3萬9千點震盪 公視新聞",
-      "published": "Sat, 28 Nov 2026 12:20:00 GMT",
-      "display_time": "11/28 12:20"
-    },
-    {
-      "source": "Google News Global",
-      "title": "直轄市長投票率65.04% 廢除非核家園公投通過| 政治 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdWMyLXRISGlfbEZCaXdjckV4T0gxb0VIUFdPYnZXZkFfaURmMXZIUDlZQTlWS2pudkJVbDRoQy1FNzFMNENzYXFWQXRmOF96blZYZFB0cmx1a01uTUNN?oc=5",
-      "summary": "直轄市長投票率65.04% 廢除非核家園公投通過| 政治 中央社 CNA 核電公投過關 工商界喊話「順應民意」：讓企業無後顧之憂 Yahoo股市 工商協進會籲穩定金融匯市秩序 強化台股支撐力 自由時報 廢除非核家園公投743萬人力挺！彭博：晶片重鎮台灣迎核能政策轉折| 公投與大選總覽| 要聞 UDN 743萬票輾壓非核家園！達人示警綠能股　喊成立「雲豹核能」 ETtoday財經雲",
-      "published": "Sat, 28 Nov 2026 17:18:00 GMT",
-      "display_time": "11/28 17:18"
-    },
-    {
-      "source": "Google News Global",
-      "title": "烏方宣稱奇襲俄基地擊中5戰機！含3架載「匕首」飛彈MiG-31 - 自由軍武頻道",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLd2ViOHFYUmZzTVpLV2VYdVBJV3ByRWg3a1JYNGxHcnIxeV9oMEx3MDhEYTlPUkJ0T0lESDdySXpBMDBZbXFLcVd4d254eFF4N25VaENHYTJYcnpZaFRfcNIBZkFVX3lxTFBpdWxPWmtpOEdXMjdITUR0SVR5bm1HNkRRTng3bzRnY2d4b2VWbzl2Vk4xVmVaWDU5bXJFdnBubG40cmctVXZiUHFRd2JXRlRuNHJac3FmOGNQVG5fazFaZHhObXgzUQ?oc=5",
-      "summary": "烏方宣稱奇襲俄基地擊中5戰機！含3架載「匕首」飛彈MiG-31 自由軍武頻道 澤倫斯基緊急警告！俄羅斯恐在幾天內發動「大規模空襲」 Yahoo新聞 俄羅斯發動大規模襲擊 烏克蘭26處遭襲 鉅亨網 澤倫斯基批美對俄施壓不夠 川普：已要求蒲亭停止軍事侵略 公視新聞 烏克蘭無人機夜襲！俄軍稱一夜擊落1246架 莫斯科成攻擊目標 TVBS新聞",
-      "published": "Sat, 28 Nov 2026 07:57:00 GMT",
-      "display_time": "11/28 07:57"
-    },
-    {
-      "source": "Google News Global",
-      "title": "黃仁勳重掌輝達仍有變數？旅美教授：美國兩黨應該都動不了他 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOTUZvQk1vMUxtU3NRUHBhM1hsbVVRX2k0OTRqWk1CVmtDMFdQVXMxUU5iUHJVZGNPUzA3Xy1WNzRMM2syV0V6ME56Y0daazJabDNvNzRDX3hWSVktX0NMQWVxUnNrVjhvMjgyTTdSUXRmcXNibER3bWhNYUJyOTVjNGZYbjBPYUNKM3dXbWRvb0M5dkhyNTRmSjJaYnRwcFlwTmtzT2lDeFlwTHAwME1YLUZwVlg5VmJOUE1RazJFNnNvUHlFY0x0YzZ3Wlg3T2pEYm5TQTRpZUp5SHVtck9taVAtVDl4NXR5RkZhWEtiZk5aa0NQVk9uVGlDMEpmTXM3ZlJsSEFadGpKNmc2Y0NMOFdTb1ZPdHhRVk9SbGRYZGZnOTZtMHNpV25idFgzV283dkM0bjdYNm5Wb21xUFFBTHNGNTRPa1E5aHM0RnlBWXlfREl2WXV2SGEycXpIamF6SlA2Rk1kdHNIbW03dWZzQ21rMEJrNDhiT2RYNkthTjBmN25wS0h0eGFvREFWQQ?oc=5",
-      "summary": "黃仁勳重掌輝達仍有變數？旅美教授：美國兩黨應該都動不了他 Yahoo新聞 黃仁勳換下皮衣之後，大家看見了什麼？一件 Dior 外套的時尚公關學｜跨界實驗室｜關於時尚 Storm.mg 美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵 鉅亨網 力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅 UDN 川普再秀「交易的藝術」：一通電話加上矽谷人脈，輝達董事會同意黃仁勳回鍋 TechNews 科技新報",
-      "published": "Sat, 28 Nov 2026 03:51:20 GMT",
-      "display_time": "11/28 03:51"
-    },
-    {
-      "source": "Google News Finance",
-      "title": "外資今年狂賣台股近3.5兆！法人喊AI產業止穩 有望上看5萬點 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTBiZzJKRkw1bmpUUVV0eFJabUQ1Z2lVT1N1TE5ENkF2TTM4UUlGNVp2UVZQY2VnaFY1eVhDR05EZFN2RjAwems4alpad1lKaTM3MkJiQVFNLWxrRzA3bmpOSFhzc2JBOElIcEdoRzBpT21zd0ZSb1YwcDhOenJyOVRn?oc=5",
-      "summary": "外資今年狂賣台股近3.5兆！法人喊AI產業止穩 有望上看5萬點 壹蘋新聞網",
-      "published": "Sat, 28 Nov 2026 02:39:00 GMT",
-      "display_time": "11/28 02:39"
-    },
-    {
-      "source": "Google News Global",
-      "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQnJKdXprTXJFX014eHlrQ3l6TEtMc3Vhcnk5dFVoeG04NDI1dHVnRXk3Q3p5YVpYTVZ3aTlQNUxSS0dWYjhYUXVlMDZHbFE?oc=5",
-      "summary": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級 鉅亨網 中國瘋搶輝達B300伺服器！黑市喊價300萬美元 比美國貴逾4倍 Yahoo股市 《DJ在線》AI伺服器出口管制再升級？供應鏈看短期干擾- 新聞 MoneyDJ 輝達傳喊停東南亞出貨 星急磋商 自由財經 黃樂事件後》美國出口管制升級 台積電暫停部分中國先進製程訂單 | 信傳媒 LINE TODAY",
-      "published": "Sat, 28 Nov 2026 10:10:05 GMT",
-      "display_time": "11/28 10:10"
-    },
-    {
-      "source": "Google News Global",
-      "title": "AI股大反攻！費半狂飆4.69％、道瓊大漲591點 日月光ADR暴衝逾6％ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQRzFSMXJ0QlNyNERCOTVwUVh0eXhZMEkzMEE0SUtZM1JhRzUzajB3bTg4UTFOUDVzV1pHQjRmNnJwQzhZWDA0R2pTeFgtdFJuYWRnTVQ0T0J3ZVZFYXpYUWh4dXI0YVFEbXF2WFQ3bGt3QjJ3RjhCRXBYeWtuaGlKdGtFcnF1bzNEcld6cXE0dkVzUEpGWGZlMnFlWks5bjBfaTRtc3UxSDVzNmxpcF81enpvNUl4TFRuN3hDWWd1dkotcWdYeFN5N3FMZDZUUmNlMGtGRVYtSDhPY3VSU2kwNG1NZDA3VTltNk1YajczUGZ6Z3NJSnJRRmNpVnZjWGtOS2tUWmZ6aGQ2eThNMzQ2V2xzTG9Hc0daNEFtbHVwZTE3bnZRS2lZRFNLa3prck5HVHFROXItLUowdGNBUjRTbUN5Q3MzbkkwclMzdHViZzFaWlZj?oc=5",
-      "summary": "AI股大反攻！費半狂飆4.69％、道瓊大漲591點 日月光ADR暴衝逾6％ Yahoo股市 美股黑五半日市強勢反彈 科技股領軍納指終場收漲2.3% Yahoo股市 美晶片股強彈 本周就業報告、黃仁勳作證與科技業財報考驗反彈能否延續 經濟日報 〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價 鉅亨網 費半漲逾4% 下周行情聚焦輝達動向、川普關稅等六大項目 聚財網",
-      "published": "Fri, 27 Nov 2026 23:00:00 GMT",
-      "display_time": "11/27 23:00"
-    },
-    {
-      "source": "Google News Global",
-      "title": "黃仁勳回鍋輝達談話全紀錄：坦承不忠、檢討高壓管理、撇清白宮干預，五大重點直擊 - TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDlhS1RzRDNqdGtxTTk1WXhpbXktbVJ2WE04dFMyRlQ5bGtlcHpkNFQwdWFFTTU5a0hBMmVzVkFVWXNxeldld0pabktjWGRXWmh2OUJsbkdwSFM3THZ4bXdQSHFPaENkcTgyLWQzTUloeUJWdnh6UGdxNnlJM1h4QV9TTGVveW5mOWJCQUZtaVBuQXAwYk9UeGlfcW00Z21LOEwxMEdaU3RfS0FRT0YzYzJFRDlkQVlWZHc?oc=5",
-      "summary": "黃仁勳回鍋輝達談話全紀錄：坦承不忠、檢討高壓管理、撇清白宮干預，五大重點直擊 TechNews 科技新報 黃仁勳換下皮衣之後，大家看見了什麼？一件 Dior 外套的時尚公關學｜跨界實驗室｜關於時尚 Storm.mg 美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵 鉅亨網 醜聞纏身黃仁勳回鍋掌舵 AI惡搞影片掀熱潮 Rti 中央廣播電臺 黃仁勳不穿黑皮衣了！復職改穿10.8萬名牌夾克 專家解讀背後訊號 Yahoo新聞",
-      "published": "Sat, 28 Nov 2026 06:32:13 GMT",
-      "display_time": "11/28 06:32"
-    },
-    {
-      "source": "Google News Global",
-      "title": "力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJRWRHSy1UUjdqN083a3ozSGVHNGo2Wms1dUdMOE92Z2ZkZzF0dDh1MXdwaWdMZ1daZVpBYTFWRWxYYS1wejBNREJNekJ4ZEQteWJv0gFYQVVfeXFMT2lBN3NINGV5V0o1ZXJBU0ZTTEItaEtnZlYyQmpQMHJCQjd2LVdQZ2FLRDdmXzVEQ0VPeTRySkZGMTdmMXpoN3BrTkhyRFZmUzk1ejV2RW9EWA?oc=5",
-      "summary": "力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅 UDN 黃仁勳閃電回鍋激勵輝達大漲 調研揭製造業導入AI真實落差 Yahoo股市 美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵 鉅亨網 川普再秀「交易的藝術」：一通電話加上矽谷人脈，輝達董事會同意黃仁勳回鍋 TechNews 科技新報 草根移民的艱辛史引共鳴！台灣英雄黃仁勳兩岸罕見一致力挺- 國際 工商時報",
-      "published": "Fri, 27 Nov 2026 22:00:00 GMT",
-      "display_time": "11/27 22:00"
-    },
-    {
-      "source": "Google News Global",
-      "title": "美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％ - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XYjQwX2UxYnE0bVB5RXFITmJsb1gwUVRpbkNJbFZkb3dJekt2T2ZIaE9zX2ZFZURDNjVYNW5iRHIxNGJORkZRd3Z3UlZWS1dIWHI1dGVBS3B3eGQwUkdr0gFkQVVfeXFMTjNGYkRhQ3N2dGZCa1RwY3RsNnFzaXJhUEUzcjJ2bUFrTHdLZTlWMTU3SThHbWdUOXI1WTEzUmZiUHkwMG5Jd0w3RWhQVjNIYTZMdGM2T05RVHlpSDY4ajEwb0dqTQ?oc=5",
-      "summary": "美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％ 自由財經 AI疑慮暫歇、晶片股強彈下周開盤前五件值得留意的國際大事| 全球財經| 全球 UDN 費半漲逾4% 下周行情聚焦輝達動向、川普關稅等六大項目 聚財網 AI股反攻！美股收高近600點　台指期夜盤反跌 ETtoday財經雲 美股回神！科技股帶動4大指數反彈 道瓊寫4年最大單週漲幅- 新聞 MoneyDJ",
-      "published": "Fri, 27 Nov 2026 21:57:32 GMT",
-      "display_time": "11/27 21:57"
-    },
-    {
-      "source": "Google News Global",
-      "title": "川普態度丕變！ 要求莫斯科結束戰爭 北約警告法國「介入戰爭將獨自面對」 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQcFc0cmVLVkJlR0FaZWt4NnZfcG1FOFdBekFrTHk3OWZGemRCT1ZsektZTkloLTBnckxfZVY5WmU0b19DcENST1ZKbEY0Y0l3dkFseW9YcTd5bTEwZE5kay1xSFFYekhxc2NFRVIwa3k3ZlQtOHBHWUJVaEN5S3JjMlVMS3FYcDVhRWlxSjVZOVNOVUpUMS1ITi1GdElXb1FWY0owNmgycThyMUdDRktVNHpjal9jelBUVGZpcHRuNUcyVnpodTRfZ0U0OV94Rkg2NmZKUVgxeEpyMi1ELTFobG5uemNiZk9kRzZ6d2dyYi1Selg5bTJFcklLYU9kN1NTbENWb1FWOXpWbnIwOVBQaW9KOHM2VklicXFSWi04Y2l6aFFuUEVlT24yb2hpTlJua2xxdnNvWVlUVVRtR0FINGxkVzdPN3cyM2NxMWpQckl0ZnBrZklvaF95b19LOUdwRFRFM1ZDVmNFVUNBVWtWMW1NRVY2X0RMVGh6cUhaSWFyYU5BSjZpVS10RzJTQTJxeEVqSlVheDBOY3hDMEw5UklLZVdKNG40QjlUdnpta2tqbzZFdnRYZUpQaTB6SU0?oc=5",
-      "summary": "川普態度丕變！ 要求莫斯科結束戰爭 北約警告法國「介入戰爭將獨自面對」 Yahoo新聞 川普敦促普丁儘速達成協議 烏俄可能實現停戰｜#鏡新聞 Yahoo 川普稱普丁「朋友」 澤倫斯基：就像說希特勒是朋友 Rti 中央廣播電臺 遭疑對俄軟化 川普：我只是想達成協議 中央社 CNA 不滿特朗普稱普京朋友 澤連斯基促美施壓 中國評論新聞",
-      "published": "Fri, 27 Nov 2026 04:42:11 GMT",
-      "display_time": "11/27 04:42"
+      "title": "選後拚台股 五大名師看好回歸基本面 短多主導明日盤勢 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96QmFYV1NjX2tqeS1rcmhLT1NEQjYzbmFXNkk5eG0wTXI4em5KbW5zdi1LcnJkS3lJaWJVQTFpTHQtMVgzU0lTNmxhTGhraHhTaTRkalRzYWR6QdIBX0FVX3lxTE5VdDl1TTEwV0s5T1BVeDJIR2NJTjJxOUd0cUdMenBROVAyYkVZTHp6bVNLV0tRcG9nZGpQYjBuTFZFeG1vZGs5UnU5ekFySFlpXzRmTXZjN3pzRGd3WWpJ?oc=5",
+      "summary": "選後拚台股 五大名師看好回歸基本面 短多主導明日盤勢 經濟日報 一個月跌掉1萬點！台股選後將變盤？ 專家示警：仍需經歷「這3大考驗」 Yahoo股市 選後台股》法人：年底作帳行情 上漲機率較高 自由時報 台股基金長多格局不變 分批進場 經濟日報 政府護盤退場？永豐投顧：選後台股回歸資金面年線是關鍵- 產業 工商時報",
+      "published": "Sat, 28 Nov 2026 19:07:49 GMT",
+      "display_time": "11/28 19:07"
     }
   ]
 }
