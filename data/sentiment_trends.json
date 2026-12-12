@@ -10208,5 +10208,10 @@
     "timestamp": "2026-12-11T23:00:27.178370+08:00",
     "average_sentiment": 50.0,
     "news_count": 20
+  },
+  {
+    "timestamp": "2026-12-12T15:42:36.860648+08:00",
+    "average_sentiment": 50.0,
+    "news_count": 9
   }
 ]
