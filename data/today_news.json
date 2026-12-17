@@ -2,28 +2,20 @@
   "date": "2026-12-17",
   "news": [
     {
-      "source": "Google News Finance",
-      "title": "AI股重啟攻勢！台指期夜盤狂飆935點 今台股開盤有望挑戰續攻 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNd0VBYTFGc0xUd2N2YUVVRHJyVkFPZDg2aEV3VUJraXhPc1NUaTlYdEI0cDJXNHprVkJTVU4zd0l2am5aaVlmbzZCWHB6VURVOExxcnN0SFBOZndFYkt1TlpLYjNyaHY2UWhkYk90RGxscVNERHB4cnNPVWpoeFc2VTdmM0NMVkw0WG9iTVgzaDJVTG1VTTZTMXpEOWUtOWZreGVYWVd1dDNoUTJEcnN1UkhwUktqM2tYZXZqTHNLZVpzZ283S0pyeGZXdXllT0pWQWdHU2VEMGMtSUxza2c0OC1JLWlfMERsOHc0OUFsRE9fT1NmQzdXT3F1cjFnVXJ3TW9wNExOenFidi1aV0dqZk82NHlNcTVGU3VJbzBsenhyRjdkZklKSUFnQ2Rmc2xYNk1UcHZ2VEFLZVdSNTBZbmk1YmJsVzZqZ3NvVEVoZGdqNS1sa2NFVmM0VUZYRFMzYWVyUzhZS0JMUFMtRGxrdVZsUzFRSjVlYTNUalZjRjlTTUFj?oc=5",
-      "summary": "AI股重啟攻勢！台指期夜盤狂飆935點 今台股開盤有望挑戰續攻 Yahoo股市",
-      "published": "Wed, 16 Dec 2026 22:50:53 GMT",
-      "display_time": "12/16 22:50"
-    },
-    {
-      "source": "Google News Global",
-      "title": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNcWZTT0JVZlhXSVlsVnJjT1RtNWZBSmRMamZHVk5jQ21HOEdBR1ZpVEszbGRJLTVDdEFSZ1JPZlk4aFd6QXN0WFBENDFHeXhibVhnOVg5amhRS1RMSU1hcjJ1VEtQQm5HUEpKYUt2M2RTMnhTalZDMUxGeElkaFVpUWtTQTFuYzRBQ0lqRVhFVTNYdWU0Y2Q2LWpmNkRsQkRmRGFhNG53VHB1T1RVaXYwbElIdXVPTlF5Q2dEcWVnYTlmcjBYSDFyV3VtMmJxY0JvZ1BHbW1xOHlfMEc1a1V1NzFmUS0wOEYzUU5Pb2V3OEh3U2paeWlCMjhBYmN2ZE1qVzJULXBqQmpZcDlhZ01sWXQwWjVFWTBWQTVUQTltUzRLM1ZQY3ZOWnhocHgwV2ZEQURST2xBNjJ3QmswSkd1UGxUOGMzRU1xRWdxVGJHaFh0Slh3T3ZUZVNJYmNxQ0dIV05nNWtueE5OVE10VzR3am9Ia0tZd25ic24zQzdGNlhLZw?oc=5",
-      "summary": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％ Yahoo股市 記憶體+面板大反攻！華邦電攜友達亮燈奪量價雙增王 群創與「這兩強」一齊入榜 Yahoo股市 12／17盤前｜台股破底翻電源雙雄等12檔外資放口袋這檔航空股也飛進名單- 證券 工商時報 台指期 低接買盤拉抬 經濟日報 盤勢分析》驚奇大V轉 期貨結算外資又加空 自由時報",
-      "published": "Wed, 16 Dec 2026 22:50:00 GMT",
-      "display_time": "12/16 22:50"
-    },
-    {
       "source": "BBC Business",
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "published": "Thu, 17 Dec 2026 06:22:05 GMT",
       "display_time": "12/17 06:22"
+    },
+    {
+      "source": "BBC Business",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "published": "Thu, 17 Dec 2026 14:19:13 GMT",
+      "display_time": "12/17 14:19"
     },
     {
       "source": "BBC Business",
@@ -40,6 +32,14 @@
       "summary": "國安基金護盤護到血壓飆130！　操盤手吐心聲：點火沒人跟 ETtoday財經雲 駁斥「護盤兼護票」！ 阮清華：國安基金進退、絕無政治考量 Yahoo股市 20261217 公視午間新聞 （無網路版權內容除外）完整版｜國安基金規模擬擴大至1兆 立院財委會公聽會達初步共識 公視新聞 5千億護盤快撐不住！操盤手喊捉襟見肘 國安基金拚擴增到1兆 工商時報 國安基金進場護盤踢鐵板，台股跌幅已逾9%！這次為何績效差？ 遠見雜誌",
       "published": "Thu, 17 Dec 2026 04:05:00 GMT",
       "display_time": "12/17 04:05"
+    },
+    {
+      "source": "Google News Finance",
+      "title": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
+      "summary": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題 永豐金證券",
+      "published": "Thu, 17 Dec 2026 11:28:28 GMT",
+      "display_time": "12/17 11:28"
     },
     {
       "source": "BBC Business",
@@ -74,20 +74,28 @@
       "display_time": "12/17 02:53"
     },
     {
-      "source": "CNBC Finance",
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "published": "Wed, 16 Dec 2026 18:52:01 GMT",
-      "display_time": "12/16 18:52"
-    },
-    {
       "source": "BBC Business",
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "published": "Thu, 17 Dec 2026 02:23:09 GMT",
       "display_time": "12/17 02:23"
+    },
+    {
+      "source": "Google News Global",
+      "title": "華邦電尾盤「2.7萬張灌入」鎖漲停！股民看傻：天上掉下的禮物 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4VUU5Ni1wN0tBS0hzR0Z0bkhFU1ZPRDVqTXltU0t5ZHBVRlJYTHFybXoxSURMbFJNdG9UbHdpYUNuOEJvMmN0YVNabWVpc1ltVmfSAVBBVV95cUxOOEVrR3BMNGxXOGdnd291SDlVdU13U21NU25vVGRfMjVkMnk1aXZUTXpwdl9Vb0lVT1RLeUVjTTlmdXhUanBjeEZlckluS29ITg?oc=5",
+      "summary": "華邦電尾盤「2.7萬張灌入」鎖漲停！股民看傻：天上掉下的禮物 ETtoday財經雲 爆12萬張大量再攻漲停！「記憶體廠」目標價喊出157元 三大法人連3買挹注24.32億元 Yahoo股市 58萬股東笑到最後！華邦電爆量12萬張再鎖漲停 幕後推手曝光 自由財經 華邦電尾盤擎天柱！「單筆2.7萬張」衝漲停 原因找到了 東森電視 華邦電Q3獲利是2024全年59倍！焦佑鈞卻憂「不景氣」太晚來，記憶體榮景越長越危險？ 數位時代",
+      "published": "Thu, 17 Dec 2026 09:15:00 GMT",
+      "display_time": "12/17 09:15"
+    },
+    {
+      "source": "Google News Finance",
+      "title": "哲哲喊台股明年上看6萬點！沒達標再送1萬份雞排珍奶 曝AI爆發關鍵 - 壹蘋新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldZUkREQk4xTmVFaUFHYko1ZzBDeDNvVUVmQWpYVk4yLTE1UzkyR0hCY0xOdS1tc1ZoM3BLcml2OFgyZlBWcjR4SGdaR0doTVhZRzZVSkcyQmFDcF85cENWZXVvdGZPakpzc2VTSkJUNC1IZ1VNbTJqT1lOVHZGNHl3?oc=5",
+      "summary": "哲哲喊台股明年上看6萬點！沒達標再送1萬份雞排珍奶 曝AI爆發關鍵 壹蘋新聞網",
+      "published": "Thu, 17 Dec 2026 09:00:00 GMT",
+      "display_time": "12/17 09:00"
     },
     {
       "source": "Google News Global",
@@ -106,6 +114,22 @@
       "display_time": "12/16 23:19"
     },
     {
+      "source": "Google News Finance",
+      "title": "AI股重啟攻勢！台指期夜盤狂飆935點 今台股開盤有望挑戰續攻 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNd0VBYTFGc0xUd2N2YUVVRHJyVkFPZDg2aEV3VUJraXhPc1NUaTlYdEI0cDJXNHprVkJTVU4zd0l2am5aaVlmbzZCWHB6VURVOExxcnN0SFBOZndFYkt1TlpLYjNyaHY2UWhkYk90RGxscVNERHB4cnNPVWpoeFc2VTdmM0NMVkw0WG9iTVgzaDJVTG1VTTZTMXpEOWUtOWZreGVYWVd1dDNoUTJEcnN1UkhwUktqM2tYZXZqTHNLZVpzZ283S0pyeGZXdXllT0pWQWdHU2VEMGMtSUxza2c0OC1JLWlfMERsOHc0OUFsRE9fT1NmQzdXT3F1cjFnVXJ3TW9wNExOenFidi1aV0dqZk82NHlNcTVGU3VJbzBsenhyRjdkZklKSUFnQ2Rmc2xYNk1UcHZ2VEFLZVdSNTBZbmk1YmJsVzZqZ3NvVEVoZGdqNS1sa2NFVmM0VUZYRFMzYWVyUzhZS0JMUFMtRGxrdVZsUzFRSjVlYTNUalZjRjlTTUFj?oc=5",
+      "summary": "AI股重啟攻勢！台指期夜盤狂飆935點 今台股開盤有望挑戰續攻 Yahoo股市",
+      "published": "Wed, 16 Dec 2026 22:50:53 GMT",
+      "display_time": "12/16 22:50"
+    },
+    {
+      "source": "Google News Global",
+      "title": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNcWZTT0JVZlhXSVlsVnJjT1RtNWZBSmRMamZHVk5jQ21HOEdBR1ZpVEszbGRJLTVDdEFSZ1JPZlk4aFd6QXN0WFBENDFHeXhibVhnOVg5amhRS1RMSU1hcjJ1VEtQQm5HUEpKYUt2M2RTMnhTalZDMUxGeElkaFVpUWtTQTFuYzRBQ0lqRVhFVTNYdWU0Y2Q2LWpmNkRsQkRmRGFhNG53VHB1T1RVaXYwbElIdXVPTlF5Q2dEcWVnYTlmcjBYSDFyV3VtMmJxY0JvZ1BHbW1xOHlfMEc1a1V1NzFmUS0wOEYzUU5Pb2V3OEh3U2paeWlCMjhBYmN2ZE1qVzJULXBqQmpZcDlhZ01sWXQwWjVFWTBWQTVUQTltUzRLM1ZQY3ZOWnhocHgwV2ZEQURST2xBNjJ3QmswSkd1UGxUOGMzRU1xRWdxVGJHaFh0Slh3T3ZUZVNJYmNxQ0dIV05nNWtueE5OVE10VzR3am9Ia0tZd25ic24zQzdGNlhLZw?oc=5",
+      "summary": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％ Yahoo股市 記憶體+面板大反攻！華邦電攜友達亮燈奪量價雙增王 群創與「這兩強」一齊入榜 Yahoo股市 12／17盤前｜台股破底翻電源雙雄等12檔外資放口袋這檔航空股也飛進名單- 證券 工商時報 台指期 低接買盤拉抬 經濟日報 盤勢分析》驚奇大V轉 期貨結算外資又加空 自由時報",
+      "published": "Wed, 16 Dec 2026 22:50:00 GMT",
+      "display_time": "12/16 22:50"
+    },
+    {
       "source": "Google News Global",
       "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席 - 自由時報",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTGlkZlJFZmNwUjhFVlVZb1pzejVRR2J5NV80am4xTTRWM2J5OU8wcDJQQUY3ZlRZR2l5RWFwWjA3X194NmNyOVhCTGdyeEZmNGRWSDhvVzU5U3Y2ejdhbG1WRExiZ9IBa0FVX3lxTE95b0NhX0JQQU12Y0dFMTVNTktaZ2FMblY5OGx0bmZsYS1oVEJ3Wm9jd09kVkFTRGxTcktzSXRaRGVkc21tbVBPMUFlRi1YRmVxeVFpVVcwenlubVNSZmFRUUpsV3FOci1wVmVj?oc=5",
@@ -115,19 +139,35 @@
     },
     {
       "source": "Google News Global",
-      "title": "川普臉漲紅與習近平握手出現「怪異」動作 川普稱「他並不可怕」 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MMFVQUnJlSzlpTkFmSWxpUHdxQWxjTXlFMFZCVm5oLW03RkNwcWpGOUpzbGo1YWVWbEduYUJXVGVjRWQ4YnRTdFpPS1ZFNU5SUWt3enlsUTBUZ2tvWGdF0gFkQVVfeXFMUGoxTmNoSGVxVVJWNEJoejhIeFR2c25Sbk1SdUhrWEFoYmJrVUVZR3FMaXFjTXpGanBDbFZMbkVxbVgtZDN6RGFfOWJ0VXYydHdIRXhOTTdzTTVobDlGSmZVOTFfcw?oc=5",
-      "summary": "川普臉漲紅與習近平握手出現「怪異」動作 川普稱「他並不可怕」 自由財經 別拉我老婆! G20花絮不斷 川普不滿艾爾段「這動作」 習近平突離席10分鐘 Yahoo新聞 習近平G20致詞突有服務生亂入 川普急開口撤人- 新聞 MoneyDJ 繼APEC閉眼10秒又打嗑睡！川普G20「睡到後仰驚醒」全被拍 TVBS新聞 G20》習近平為何只用自備保溫杯？美媒盤點3種可能- 國際 中時新聞網",
-      "published": "Wed, 16 Dec 2026 14:05:14 GMT",
-      "display_time": "12/16 14:05"
-    },
-    {
-      "source": "Google News Global",
       "title": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？ - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOYUFvOWJvSS1RVWcxY3VycGZMNlotTlZRZTA0X1dZVmN0dDlFWWZld0hqcVIza2ZBTm5kSzUtOW14VThsR1kwbXptQmJYS1NCREgwNDY2OXdDbVFIb201QWpFYTQwbEFEekktSjVObl9PdmtwaV9pMzB1QTRtZHYxX0tuTTFtaGFPZF9aZ1g4b1FULVhTWUQ2VUpqRXVSVUJsTGY3OHhoZVdnQlBaVVJYa0NRaVdDbkZNc1c0SU9KQ3JSbXpxd2VWX3ZPQmNsYXlGTzVfWmdoQnlQUlhERjlOT3lHWFF2cDh6WHpjVEwzQ2pIUzFoOG9XUTBlM29XYTZJNXdEQWl0V19qMWdsR2RPbjhGbmdsLWlrcHNpeTVlWkpuZUxLUkZ5VnFNNnJmT2ZncS0wOTdEREdPX3RyemMw?oc=5",
       "summary": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？ Yahoo股市 記憶體高點漲勢進入倒數？ 2027年底伺服器DRAM恐現頹象 DIGITIMES 記憶體現貨價轉跌陳俊聖：部分產供仍緊PC售價短期不降反升- 產業 工商時報 2030 年全球記憶體供應仍不夠，三星示警 AI 推論時代結構性危機 TechNews 科技新報 記憶體價格狂飆322％還沒完？研調示警「這年」恐迎供過於求 2029年估重摔3成 Yahoo股市",
       "published": "Wed, 16 Dec 2026 21:05:30 GMT",
       "display_time": "12/16 21:05"
+    },
+    {
+      "source": "CNBC Finance",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "published": "Wed, 16 Dec 2026 18:52:01 GMT",
+      "display_time": "12/16 18:52"
+    },
+    {
+      "source": "BBC Business",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "published": "Thu, 17 Dec 2026 00:01:02 GMT",
+      "display_time": "12/17 00:01"
+    },
+    {
+      "source": "Google News Global",
+      "title": "川普臉漲紅與習近平握手出現「怪異」動作 川普稱「他並不可怕」 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MMFVQUnJlSzlpTkFmSWxpUHdxQWxjTXlFMFZCVm5oLW03RkNwcWpGOUpzbGo1YWVWbEduYUJXVGVjRWQ4YnRTdFpPS1ZFNU5SUWt3enlsUTBUZ2tvWGdF0gFkQVVfeXFMUGoxTmNoSGVxVVJWNEJoejhIeFR2c25Sbk1SdUhrWEFoYmJrVUVZR3FMaXFjTXpGanBDbFZMbkVxbVgtZDN6RGFfOWJ0VXYydHdIRXhOTTdzTTVobDlGSmZVOTFfcw?oc=5",
+      "summary": "川普臉漲紅與習近平握手出現「怪異」動作 川普稱「他並不可怕」 自由財經 別拉我老婆! G20花絮不斷 川普不滿艾爾段「這動作」 習近平突離席10分鐘 Yahoo新聞 習近平G20致詞突有服務生亂入 川普急開口撤人- 新聞 MoneyDJ 繼APEC閉眼10秒又打嗑睡！川普G20「睡到後仰驚醒」全被拍 TVBS新聞 G20》習近平為何只用自備保溫杯？美媒盤點3種可能- 國際 中時新聞網",
+      "published": "Wed, 16 Dec 2026 14:05:14 GMT",
+      "display_time": "12/16 14:05"
     },
     {
       "source": "BBC Business",
@@ -152,6 +192,14 @@
       "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
       "published": "Wed, 16 Dec 2026 11:50:47 GMT",
       "display_time": "12/16 11:50"
+    },
+    {
+      "source": "Google News Global",
+      "title": "台積電德州設廠拍板 直面馬斯克Terafab 台廠誰能兩邊賺？ - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2XzhUV3hMTlNabmVwMEQxTFplZXJfeHdIWW1hZXM5dWR4OUtKTFVHODdNbmpLcmhWSTRiVDRWOU5GQ19mbXpwUWxpZ2dfWTFoYTZrS0R2ekdWMHQxRnpZ?oc=5",
+      "summary": "台積電德州設廠拍板 直面馬斯克Terafab 台廠誰能兩邊賺？ 工商時報 再砸226億美元赴德州設廠台積電真變美積電？專家揭3大現實：不可能| 科技產業| 產經 UDN 台積電「全球20座新廠」同步動工！ 外媒驚呼：擴張速度前所未見 TVBS新聞 台積電前進德州專家：Terafab與三星、英特爾將漸行漸遠| 產經 中央社 CNA 三星擴大德州晶片投資至1330億美元 再建3座晶圓廠 PChome Online 新聞",
+      "published": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "display_time": "12/16 19:00"
     },
     {
       "source": "Google News Global",
