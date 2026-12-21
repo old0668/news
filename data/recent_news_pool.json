@@ -1,22 +1,6 @@
 [
   {
     "source": "Google News Global",
-    "title": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法通過、打破65年紀錄 - 鉅亨網",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ROWxvWmRQOFdyV01mMWhXRk80U1UwYS1ZdnQ2MDNkcmR0RVpyZ0FQMmtmMVZqOGFfNjllUW1SX1ItXzZ3QjVOcGlLQm1GaVk?oc=5",
-    "summary": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法通過、打破65年紀錄 鉅亨網 美國防授權法案參院受阻恐65年來首度無法過關| 國際 中央社 CNA 國會交接前夕卡關 美參院擋下1.15兆美元國防授權法案 Rti 中央廣播電臺 65年以來僅見 美《國防授權法》無法過關 Yahoo新聞 川普2027外交看點 國防授權法65年來首度卡關 豪豬法案待簽 美中休戰1月10日到期 蕃新聞",
-    "published": "Sun, 20 Dec 2026 14:00:03 GMT",
-    "display_time": "12/20 14:00"
-  },
-  {
-    "source": "Google News Finance",
-    "title": "〈財經週報-2027財富拼圖〉台股震盪不安 法人仍看好重登5萬點 - 自由財經",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjV2tpVzdrNV8xRDU0ajNBSmlfVGhUU3h4bHdrV0VvN0M3ZnNud3ZuTF9GZjVFcTFvYTJjUEtYTWZMUEV2bzJsUTBjeGJ1UkQ3a2NkLWhB0gFbQVVfeXFMUDlIcXVOSWNsTEk2N3Fma0k0VG5RT2QzWjdVZmdOUWR3TXFXTmNpNXp5TVVhTExYZk1ZckQ3Wk9WcVBiWFVGR0hZZ05DTEpzclY0VGxvZFhiS09lRQ?oc=5",
-    "summary": "〈財經週報-2027財富拼圖〉台股震盪不安 法人仍看好重登5萬點 自由財經",
-    "published": "Sun, 20 Dec 2026 21:30:00 GMT",
-    "display_time": "12/20 21:30"
-  },
-  {
-    "source": "Google News Global",
     "title": "川普稱台灣晶片中國製 科技專家嗆「噴垃圾話」：若真的美國早跪地上 - Yahoo新聞",
     "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPT3ZXTHNpYzhRblNVZzNhYWtRa3R3cVNHSEhiY1VQdGZZQVRqekpDSFBrNzh3WVh2eTdrMlExeW11WXhnREd4YVlBcl93N0toV2lFMlF0cXFYSVJOckxhaGZybG80cGFJYnQ1Vms0eTM5cHB5THFyS0xDY1Nfb3g0QXNFY1lwb0hZYTlnTExseklNY29CcFBGdlctMGdoLTVHRkV0VFVGRHZaZjBMTGFUSHNsVU9fd0lxR3ZsMThweEtsU2VtS3l1anVubXFkVU1tUWptSHlmQnVGZVNGXzFmWDBUV0VxTWVLWTdDdUgwNWt5TENDcjBPV21QM2ZIcjJZSjZXVmhNeEhEcTVLMkNSR0NROGJkY0tBcjJjZjNteVVxVUZiZHlOcDE0SExSWTA3dG9wcmU0dlZUS0VZZENBOURQa1FxemNqaG1WOXYyX0RZVzB0S19YSGFJOXoxeXVOMXNrQWozUVc3T3ptaDRITTFDZHM2Yk1vZmkyOHg2Nkg1R0JMdnhGdVgybTZwQ010emY0czJobWJIMFZjZzBQamRhd3lWOUU?oc=5",
     "summary": "川普稱台灣晶片中國製 科技專家嗆「噴垃圾話」：若真的美國早跪地上 Yahoo新聞 聯合報社論／川普混淆產地，我須守住AI供應鏈關鍵地位 UDN 自由廣場》台製非中製 盟友底線不容模糊 自由評論網 時論廣場》川普口惠外交 模糊台灣議題（馬準威） 中時新聞網 風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論 風傳媒",
@@ -25,19 +9,43 @@
   },
   {
     "source": "Google News Global",
-    "title": "華碩尾牙5》最大獎汽車開回家 董座施崇棠勉員工「全力擁抱AI」 - Yahoo股市",
-    "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxOY3FVWDFrdUdYZnZzR05aWUh4ZjlVVHNUNEhCLTRrNTdhOFh3WXh5X0ZOOGlMaFU2VEwtZWtfNWgyelIwYTZHTTRSeW5PSEp3V1JGbE1nNEM4cHVzMWpwTjZmRmx3ZWZsNVJpZTI4blNfa0NzTWRIcW8zaEk4bEoyUVJlcU1wbWJXc1lQNE40dkQtaTE0LV8yUkNwdGIxSXJiWWozU1VwX0dXZWc0WHBxZk1nUlBfLTVKWDJsUXRRby1PNk9Ha3ljYk4weVdNM2RyZWRCYVhjVkh2eWNsQUY0c3B6ZzVZRFFqMGw5dGE2Q0xVbEE5eDNkdFVLejNXQ2otR1lHSnh3a19LdmJtSkFjRXcyWE1kYXUtcy12ZHJiVnQxOTFyTVc5RDlqOWgtTTB2R3JBR3hDSW1Id28tb0wzWXAzb2cydkliZHNrMk83SkhueDA3OUhkS0RzWjRYLXhOazVYeFRnWlFKbmsydlZNZkRMQnlxM05WTElPQUN5N2g5NzNCdWtNTXNNQTdtYXRZaG5CbTFqclJ4WnJhMHlmOG5rQ2c?oc=5",
-    "summary": "華碩尾牙5》最大獎汽車開回家 董座施崇棠勉員工「全力擁抱AI」 Yahoo股市 施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家 中央社 CNA 幸福企業再+1！華碩尾牙卡司陣容曝光 一獎祭出「這款車」嗨翻全場 三立新聞 華碩AI伺服器訂單續擴張，施崇棠對明年營運具信心- 新聞 MoneyDJ 別人的尾牙！華碩抽獎人人2萬元 施崇棠再宣布「年終加碼2個月」 Yahoo新聞",
-    "published": "Sun, 20 Dec 2026 12:51:13 GMT",
-    "display_time": "12/20 12:51"
+    "title": "台股狂噴1100點！台積電勁揚75元 「資安+機器人」14檔攻漲停 - Yahoo股市",
+    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVm9BM1p6UXpMcGVibVZlSWhfQkptN0hkYlJBdWtsQ0JvakVzZGFsT0dBY0Vkd1FaWHJLRTJSSTFjbUtZMXMwV3JRY2Y3VkxEUEFtdXZONHJUYXo3YzMyTnVXVFF3Slk0YVBwMnJPLVhhSnYtd3lXQVB0cm5kbW9CTy1HcXFuTmU4VWhIQnVJT0pTcDdiTDZHZlZTM0FDWnNEQ1QzNUFtZExSWWtVM1lSTU1aY3lhUTV2cXVqQWhQOWJFcU5VWlhaejhCdThHSkpqYTl2VmcteWpiRzk0aUxIcVFnTW55ZjdhRTdlY1VCT1hMWm0tZFc1TlJBWGw1Tm1XY1lYcUk0R2pJOWx3SkRvVWRiN1o5R3RRQXU0VDNia1kyZ2s5a1VpRndwMHZicEh6R0xKeDNKRDRBT0lRV3NBMTh6TDIwY1FkVU9GTnRlZUk2dzB2V2o2VTl0cw?oc=5",
+    "summary": "台股狂噴1100點！台積電勁揚75元 「資安+機器人」14檔攻漲停 Yahoo股市 12／21盤中熱門焦點股- 證券 工商時報 快訊／台股挑戰40K！漲483點至38921點　台積電漲30元 ETtoday財經雲 美股連3紅！台指期夜盤飆842點 台股伺機叩關4萬點 TVBS新聞 台股年底4萬5有戲？專家曝「這形狀」越來越完整：感覺多軍真的有在集合 | 張庭維 | 新聞 風傳媒",
+    "published": "Mon, 21 Dec 2026 04:30:56 GMT",
+    "display_time": "12/21 04:30"
+  },
+  {
+    "source": "Google News Finance",
+    "title": "美股強漲帶動！日經盤中飆逾900點 韓股重返5200點 - TVBS新聞",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81Ny0yNUZuWGpPYnBVUjA0UThLMUpHUTBqall1TFMwQTlnT0VMNUpXZjltTXpaUF9ZTWd0NW1mRjFaT0E2ajhTMDc1ZzNwUTg?oc=5",
+    "summary": "美股強漲帶動！日經盤中飆逾900點 韓股重返5200點 TVBS新聞",
+    "published": "Mon, 21 Dec 2026 02:06:00 GMT",
+    "display_time": "12/21 02:06"
   },
   {
     "source": "Google News Global",
-    "title": "買手機到底要選多少記憶體？專家解析容量差異一次看懂 - 自由電子報3C科技",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zLVlVYWRiOG9weXN2aG5kSjlHRFZDS3gwUGlueWtHNHdiMkxJeFFiZWVQa3NPa3BidENZdi1uQVFfcjM3aWxj0gFMQVVfeXFMT0hQOVhqVS1FT2Rqc3g3VjdCVDZIak8tN1VnYnhSQjJsbERkNUlKNjVsd1JObXI1ZkQ2UU1RTkc4V2VFTVQ4M3hBTXluSQ?oc=5",
-    "summary": "買手機到底要選多少記憶體？專家解析容量差異一次看懂 自由電子報3C科技",
-    "published": "Sun, 20 Dec 2026 09:15:00 GMT",
-    "display_time": "12/20 09:15"
+    "title": "施崇棠一句話！華碩漲逾4%重返800元 分析師：上攻還有一關 - Yahoo股市",
+    "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQQUVHbERKQmxqVl9JNEVEdzVKYnJDNThGeWgyTjhOdFNBbWx6aHc0Wi1YSmhlOUZjVjlPTGxJLS1MNU5RWkExaXpxbUtkV0NsUzV6eG9ENzVTX2drbXhab1hLWXVGZGtUeWg4a3ZpZXJvc2d4UVhQbGdhQ21HNmJlRTRnZ0taenpSXzJZdjVhQzE1b2x5RW1xSTF2b2xxeXNERDlTT01HcXNZblA2T21LeDctYmVMbC1mS1cyeGxxMVZaOU5jem1kdS10UDBzRW10TTVUZFN2MUFXREIycHQ3bjgtVTVBcklBMWoxdVYxWWxkLWR0NGxqRXZkRi1jcDkweFhQdm9Kc0V3bzFGVTZzaVNnbWI3ZEJfMEhscVdnM0ZDM1R4X2FPakNnU01fVjVOOEtjVHJPVnJLelBVXzg3LVdRdHlxRURJa2Zva0t5V1JXNlBQczYzbGFBSERoT0V5X0VvRkw0R01xaHdqbXZLd2FjYTNPYVE1ZFJ0eDVzVm5Ndw?oc=5",
+    "summary": "施崇棠一句話！華碩漲逾4%重返800元 分析師：上攻還有一關 Yahoo股市 華碩兩招迎戰PC逆風！AI伺服器添動能 投顧估明年EPS上看103元 Yahoo新聞 政府普發現金1萬還沒拿到！這1家公司砸17億「普發兩萬紅包+2個月年終」 董事長：有信心度過AI波動 風傳媒 華碩尾牙人人有獎施崇棠發逾1.6億元普獎再喊送2個月大紅包估逾17億元- 產業 工商時報 為黃仁勳抱屈！華碩明年伺服器衝6,000億元大關 施崇棠揭2大風險 UDN",
+    "published": "Mon, 21 Dec 2026 01:49:42 GMT",
+    "display_time": "12/21 01:49"
+  },
+  {
+    "source": "Google News Global",
+    "title": "川普稱台灣晶片「中國製造」! 吳嘉隆酸根本在「表演」 揭背後盤算 - 自由財經",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVE9vM3g5ems3OFhHVm93dU1aRERtTW1NRU5vcWszekhKZ2p6djZrd3N6Z0lDS0NjTG9wZ3JhY2NfYnU5S3pFRldwck1Pc2REbjFoT2kzSy0zaGZ6aHVz0gFkQVVfeXFMUHZNNWg4RVFmUEMwTkh0WUM0U1ZsWXFXQVRwTFhpUU5HdWVJN2tscnNKRlJxVzZ0UGdjRUUyM1NuMHN2cTZMVmRXNENkTmZnZHZPc0JiTTBlQmdfT05zam8zMENhLQ?oc=5",
+    "summary": "川普稱台灣晶片「中國製造」! 吳嘉隆酸根本在「表演」 揭背後盤算 自由財經 川普一句「晶片台灣、中國製造」掀波瀾！台積電遭捲地緣政治疑慮仍奪成交王「這檔」Q3營收躋身全球IC設計前5受矚 Yahoo股市 美國與矽盾都不能成為台灣安全上的靠山 ETtoday新聞雲 川普稱台灣晶片「中國製造」 潘孟安駁「完全錯誤」：台美溝通無虞 自由時報 從「棋子」淪為「棄子」？陸官媒列3大理由：美國必然棄台 經濟日報",
+    "published": "Mon, 21 Dec 2026 01:33:45 GMT",
+    "display_time": "12/21 01:33"
+  },
+  {
+    "source": "Google News Global",
+    "title": "美晶片出口管制法案助攻？台積電漲35元站上月線 分析師看多 - Yahoo股市",
+    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNUEJDOEJTWVlNeTBPVGNpejZGTlJ6bm42a0pmcGVGME92VG1vUzNUVXF3c2pmXzhUcFNfYnRnTEJ4U2VlYWRwS2pKbEYya0c2V1hvVTJTdng4VUFVMUtCa0h3UmVpUFFRVGg5eEkzVU9HRUNCREtJSU1uRkFhR3ZFdUl5ZHdWTkRRY2dLX2hHUFFWMUN1c1hLbkJVUTBnbUUwbFpQRUU1TlRtZjQ3UWFza2dNMkRibWJTLVRpLVZHSGVvTS0weE1fNGlBaUtxa09yNDh2eFY0U2dYZEs5bTJiNlF3WjlBd0d0ODVKOFljQVZ5aGQwZU1kM08yM0pYdnYwR0dYSHMtbVpYU2FLa2FHc1c1bGlIdG5PcVRta1NvNHJlZ2d6STZiUUh6T004SkQ2WHM1cEIzWnRvQXRCc0hzVUtDSkFtUHYzZ1hJRnNUaWxYVE5IV3daTDQ0dl9hUFBhWjZmMlMzN0I2eWt5NHBjTnJmcWhoSGJUaV92U05CZ0RyMUQxTTB1Vlp2UXJvS29pQmxmbXpCZw?oc=5",
+    "summary": "美晶片出口管制法案助攻？台積電漲35元站上月線 分析師看多 Yahoo股市 美國參議院連夜通過「史上最嚴」晶片出口管制法案 劍指中國 UDN 美國會擬擴大晶片管制 台灣AI供應鏈走勢分歧 公視新聞 台灣1公司遭列美國黑名單！涉「系統性、產業級規模」晶片走私，已有9 人被起訴 風傳媒 盧特尼克聽證會遭質疑！美參院盯上副手「拒作證恐遭傳喚」 TVBS新聞",
+    "published": "Mon, 21 Dec 2026 01:18:45 GMT",
+    "display_time": "12/21 01:18"
   },
   {
     "source": "Google News Finance",
@@ -54,6 +62,22 @@
     "summary": "台股單週震盪逾4000點！投顧揭本週攻防 留意4萬點關卡壓力 壹蘋新聞網",
     "published": "Sun, 20 Dec 2026 17:00:00 GMT",
     "display_time": "12/20 17:00"
+  },
+  {
+    "source": "Google News Global",
+    "title": "川普碰壁！美國國防授權法案闖關失敗 恐65年來首度難產 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02cWwxN2s1cFZVRktTbm0zWXBiVUJrM0dGVGJjZzI1OXhPU20xckFoZVhpWkdfT3FkYXBkU2NXN0NTYjB4WFJ2MnVVd2M4TmR50gFWQVVfeXFMTnphT0IyVUVPY1h0T0daMHFsWnBpR1hUbDdvaGJsWmdlV1dUNmdiMldsZzU2WU5iVDkwXzlJRHNCZzRuLWJvaG5TdV9NQktrQ1RWWjhWVnc?oc=5",
+    "summary": "川普碰壁！美國國防授權法案闖關失敗 恐65年來首度難產 UDN 美國防授權法案參院受阻恐65年來首度無法過關| 國際 中央社 CNA 預算1.15兆美元╱美參院擋下國防授權法案 晶片與設備出口管制先過 自由時報 美國國防預算卡住了，對中共的AI晶片管制先過關！參議院吵伊朗戰爭，防堵中共拿晶片沒人反對 放言Fount Media 川普2027外交看點 國防授權法65年來首度卡關 豪豬法案待簽 美中休戰1月10日到期 蕃新聞",
+    "published": "Mon, 21 Dec 2026 00:13:44 GMT",
+    "display_time": "12/21 00:13"
+  },
+  {
+    "source": "Google News Finance",
+    "title": "2027台股新局2／近2千座資料中心建設存變數！AI台廠獲利恐遞延 台積電1數字成關鍵 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRjllWXk5bTZPNWsyYjlDVERwMFQyMkJBRFh6MUNnMlNxclVLVlc1dTNEY2R5ZDVNNW5vaGRKVU9tSkRHT0NmUzRZd1ZsLXBPWG5uVm9GRjJRNUgyQkE?oc=5",
+    "summary": "2027台股新局2／近2千座資料中心建設存變數！AI台廠獲利恐遞延 台積電1數字成關鍵 鏡週刊Mirror Media",
+    "published": "Sun, 20 Dec 2026 22:58:58 GMT",
+    "display_time": "12/20 22:58"
   },
   {
     "source": "Google News Finance",
@@ -73,11 +97,51 @@
   },
   {
     "source": "Google News Global",
+    "title": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法通過、打破65年紀錄 - 鉅亨網",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ROWxvWmRQOFdyV01mMWhXRk80U1UwYS1ZdnQ2MDNkcmR0RVpyZ0FQMmtmMVZqOGFfNjllUW1SX1ItXzZ3QjVOcGlLQm1GaVk?oc=5",
+    "summary": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法通過、打破65年紀錄 鉅亨網 美國防授權法案參院受阻恐65年來首度無法過關| 國際 中央社 CNA 國會交接前夕卡關 美參院擋下1.15兆美元國防授權法案 Rti 中央廣播電臺 65年以來僅見 美《國防授權法》無法過關 Yahoo新聞 川普2027外交看點 國防授權法65年來首度卡關 豪豬法案待簽 美中休戰1月10日到期 蕃新聞",
+    "published": "Sun, 20 Dec 2026 14:00:03 GMT",
+    "display_time": "12/20 14:00"
+  },
+  {
+    "source": "Google News Finance",
+    "title": "〈財經週報-2027財富拼圖〉台股震盪不安 法人仍看好重登5萬點 - 自由財經",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjV2tpVzdrNV8xRDU0ajNBSmlfVGhUU3h4bHdrV0VvN0M3ZnNud3ZuTF9GZjVFcTFvYTJjUEtYTWZMUEV2bzJsUTBjeGJ1UkQ3a2NkLWhB0gFbQVVfeXFMUDlIcXVOSWNsTEk2N3Fma0k0VG5RT2QzWjdVZmdOUWR3TXFXTmNpNXp5TVVhTExYZk1ZckQ3Wk9WcVBiWFVGR0hZZ05DTEpzclY0VGxvZFhiS09lRQ?oc=5",
+    "summary": "〈財經週報-2027財富拼圖〉台股震盪不安 法人仍看好重登5萬點 自由財經",
+    "published": "Sun, 20 Dec 2026 21:30:00 GMT",
+    "display_time": "12/20 21:30"
+  },
+  {
+    "source": "Google News Global",
+    "title": "華碩尾牙5》最大獎汽車開回家 董座施崇棠勉員工「全力擁抱AI」 - Yahoo股市",
+    "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxOY3FVWDFrdUdYZnZzR05aWUh4ZjlVVHNUNEhCLTRrNTdhOFh3WXh5X0ZOOGlMaFU2VEwtZWtfNWgyelIwYTZHTTRSeW5PSEp3V1JGbE1nNEM4cHVzMWpwTjZmRmx3ZWZsNVJpZTI4blNfa0NzTWRIcW8zaEk4bEoyUVJlcU1wbWJXc1lQNE40dkQtaTE0LV8yUkNwdGIxSXJiWWozU1VwX0dXZWc0WHBxZk1nUlBfLTVKWDJsUXRRby1PNk9Ha3ljYk4weVdNM2RyZWRCYVhjVkh2eWNsQUY0c3B6ZzVZRFFqMGw5dGE2Q0xVbEE5eDNkdFVLejNXQ2otR1lHSnh3a19LdmJtSkFjRXcyWE1kYXUtcy12ZHJiVnQxOTFyTVc5RDlqOWgtTTB2R3JBR3hDSW1Id28tb0wzWXAzb2cydkliZHNrMk83SkhueDA3OUhkS0RzWjRYLXhOazVYeFRnWlFKbmsydlZNZkRMQnlxM05WTElPQUN5N2g5NzNCdWtNTXNNQTdtYXRZaG5CbTFqclJ4WnJhMHlmOG5rQ2c?oc=5",
+    "summary": "華碩尾牙5》最大獎汽車開回家 董座施崇棠勉員工「全力擁抱AI」 Yahoo股市 施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家 中央社 CNA 幸福企業再+1！華碩尾牙卡司陣容曝光 一獎祭出「這款車」嗨翻全場 三立新聞 華碩AI伺服器訂單續擴張，施崇棠對明年營運具信心- 新聞 MoneyDJ 別人的尾牙！華碩抽獎人人2萬元 施崇棠再宣布「年終加碼2個月」 Yahoo新聞",
+    "published": "Sun, 20 Dec 2026 12:51:13 GMT",
+    "display_time": "12/20 12:51"
+  },
+  {
+    "source": "Google News Global",
+    "title": "買手機到底要選多少記憶體？專家解析容量差異一次看懂 - 自由電子報3C科技",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zLVlVYWRiOG9weXN2aG5kSjlHRFZDS3gwUGlueWtHNHdiMkxJeFFiZWVQa3NPa3BidENZdi1uQVFfcjM3aWxj0gFMQVVfeXFMT0hQOVhqVS1FT2Rqc3g3VjdCVDZIak8tN1VnYnhSQjJsbERkNUlKNjVsd1JObXI1ZkQ2UU1RTkc4V2VFTVQ4M3hBTXluSQ?oc=5",
+    "summary": "買手機到底要選多少記憶體？專家解析容量差異一次看懂 自由電子報3C科技",
+    "published": "Sun, 20 Dec 2026 09:15:00 GMT",
+    "display_time": "12/20 09:15"
+  },
+  {
+    "source": "Google News Global",
     "title": "不是台積電！美媒點名3檔「怪獸股」值得長抱20年 輝達也未上榜 - Yahoo股市",
     "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPeWpxa1lIUUhZWjZXa1YwTERRT3E2X3RUbzQ3MTFwR3lSZ3FRdWNCaVM4V0pBbkpTR1lEczRjcUFGM1kxdTM2NF9XWWpRUS0xUlR4YWs5cVk2Y0RiMVB5N2RxY0FYSWlORjZYRkhadVZmSHdRQ1dxbWQxbTM0SEJWdE9EekJzM1FBeG1ibFlLS2M4cjdsTkh1b0gtLVR6cW1tZjRjb0o5ZGJ0aXp5VU9uR1I2eG1yX3M3TWhnOU5vNkNweUU5SGN4TUVuQm5MTGpMSkZLNVdGTlJWS2FIa2gwYXN0MTlaSWk5OHdSMGRxRmNUc05aUUY1Ykk1YjhJc3F4VVRFUXA1cHlDZVhEaVI1QUJfYlhTUDdXdTNLbnpuUUoxTDRmRW1MTndMWEdxVHBPbzVWUTZHdTRlV0xGdmR5eGMycVFENWNucXcyUUtMSld3TzB0NHZNVFZxTzZfWER0ZWFBTGNhaGtVQ0V2T0EzYm9nVGN6TEd6VElvd2tNVXo2ZUxm?oc=5",
     "summary": "不是台積電！美媒點名3檔「怪獸股」值得長抱20年 輝達也未上榜 Yahoo股市 不是輝達、台積電！外媒點名「這3檔怪獸股」　值得穩抱20年 ETtoday財經雲 輝達、台積電都沒入榜！外媒點名這3檔「怪獸股」抱緊20年 自由財經 輝達、台積電竟落榜！外媒點名「3檔黑馬股」 未來20年仍具爆發力 三立新聞 AI購物時代來了！3檔「怪獸股」值得投資20年 東森新聞",
     "published": "Sun, 20 Dec 2026 04:44:23 GMT",
     "display_time": "12/20 04:44"
+  },
+  {
+    "source": "Google News Global",
+    "title": "德晉科技遭列管制清單 和海投資火速辭董事及法人代表 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yTjZ4Y2lPZE9icmlZNURJTDJ0a3o2bEVlU1pzUzA1V0E0azNzcTYxVi1lcWxLbjhLODVqWmdVb2dNY2dObFZRYjI3UnZvYTRK0gFWQVVfeXFMTnVBNGRUVW41LTk0RFNnUU5tVGtWN0V5Y0hTWGQ1LUR2VmV0cG1VUW0xWUFUUjRyd0lnV3NxM3I4UE9sbjJ5cTZqZGVaVFd3aFVyUG83RHc?oc=5",
+    "summary": "德晉科技遭列管制清單 和海投資火速辭董事及法人代表 UDN 網通一哥智邦遭美國列「出口管制」？重訊澄清仍吞半根跌停每張蒸發11萬元分析師：情緒性錯殺 Yahoo股市 美國實體清單增列10台企 台灣經濟部啟動晶片轉運調查 DIGITIMES 美國宣布AI晶片管制黑名單 10家台灣企業、2個人入列 - 新聞 MoneyDJ 不受「出口管制黑名單」影響 台股站上「39K」 新台幣開升走升 經濟日報",
+    "published": "Sun, 20 Dec 2026 10:19:53 GMT",
+    "display_time": "12/20 10:19"
   },
   {
     "source": "Google News Global",
@@ -94,6 +158,22 @@
     "summary": "美媒：AIT電文點名這家台灣公司 涉逾2億美元輝達晶片走私 udn 盧特尼克曝關鍵時間軸！「此時機」是否斷供攸關黃仁勳去留 自由財經 盧特尼克為何對國會狂提台灣？吳嘉隆揭他承認了「美國這弱點」：對台灣是好事 | 張大任 | 新聞 風傳媒 川普稱盧特尼克、貝森特「化解」對晶片出口中國歧見 Rti 中央廣播電臺 盧特尼克公開時間軸 影響黃仁勳去留 Yahoo新聞",
     "published": "Sun, 20 Dec 2026 01:09:36 GMT",
     "display_time": "12/20 01:09"
+  },
+  {
+    "source": "Google News Global",
+    "title": "半導體風雲／台積電美國擴建浮現 雙基地考驗全球戰力 - 聯合報數位版",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51SVNxUV93Yk95eXl4SmZ2dlNYc1VYT2xmUDMyLXV5MGxCajI1NnlWdG5XT3BJOUQyQ0FSSTlKa0JyTHZPck92bkdyWjFoQU5qYW5sQmdDWQ?oc=5",
+    "summary": "半導體風雲／台積電美國擴建浮現 雙基地考驗全球戰力 聯合報數位版 前往 Google 新聞瀏覽更多頭條新聞和觀點",
+    "published": "Sun, 20 Dec 2026 01:00:00 GMT",
+    "display_time": "12/20 01:00"
+  },
+  {
+    "source": "Google News Global",
+    "title": "川普曝白宮查獲極敏感文件！下令延長中國介選調查 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFN0djYVYwdXdfXzBrdFhFS0tYY2FxMVE3ZnUyU2tUTEpVV3FTTUNkM3FhZklodUZYOTIzaGNCYzBUUnNXSHFtWW8yWnBzOVho0gFWQVVfeXFMTWhHeFJtcnhweUt1ZFltVG5KdHNpT2t3c1JPOVEyZzdqRUpHQy1YamJWWExBdHdOQWZqQzRGNVd1b1NodlhVbHlnckxwRUNRc1ZINXoza3c?oc=5",
+    "summary": "川普曝白宮查獲極敏感文件！下令延長中國介選調查 UDN 川普稱選舉舞弊與外國介選報告準時提交 會適時解密 Rti 中央廣播電臺 發現新事證？川普要求延長中國涉嫌干預美大選的調查期限- 兩岸 工商時報 川普要求白宮專案小組續查中國是否干預2020大選至2027年！他發文稱找到「極為敏感的文件，必須公諸於世」 風傳媒 白宮透明小組延任 路透︰查中國介選 自由時報",
+    "published": "Sat, 19 Dec 2026 23:44:11 GMT",
+    "display_time": "12/19 23:44"
   },
   {
     "source": "Google News Global",
@@ -128,14 +208,6 @@
     "display_time": "12/20 01:00"
   },
   {
-    "source": "Google News Global",
-    "title": "半導體風雲／台積電美國擴建浮現 雙基地考驗全球戰力 - 聯合報數位版",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51SVNxUV93Yk95eXl4SmZ2dlNYc1VYT2xmUDMyLXV5MGxCajI1NnlWdG5XT3BJOUQyQ0FSSTlKa0JyTHZPck92bkdyWjFoQU5qYW5sQmdDWQ?oc=5",
-    "summary": "半導體風雲／台積電美國擴建浮現 雙基地考驗全球戰力 聯合報數位版 前往 Google 新聞瀏覽更多頭條新聞和觀點",
-    "published": "Sun, 20 Dec 2026 01:00:00 GMT",
-    "display_time": "12/20 01:00"
-  },
-  {
     "source": "Google News Finance",
     "title": "新ETF開募！中信台灣聚焦主押AI供應鏈ROE選股邏輯一次看00907永豐優息存股12月23日除息美國12月23日五大數據登場升息後PCE走向決定美股方向中油宣布汽柴油維持原價｜投資早知道 - Yahoo股市",
     "link": "https://news.google.com/rss/articles/CBMiygdBVV95cUxNWmpCQmhtdTdhOW5nT2psTmR1TW1RSHdFb0FaUHhwSi1qcjR3QVpjVVRLbEo0ekJUNF9BS3JrRmcya2QzcUozRDFMTTFXc3l1YTdyMENVcDhRZ08zXzFVZmFLR2RoRUpIUzl1OGlTRk4zVjJNQzBlc19XZmNBdGhxMVJWSjZrU2JKbXVuM2lpdHFPYjl3YjYxV3k4YXJ2d0VneDhkTlRNbFQzV2lkS2Zra3E4cG5QV0J0WXN4M2UtdU5vYmNjUmZYWV9CNm1rTmUyNV94TEhtemtrYlJUSXhYTmxWSjRzNTRHMHdScno5RDd4Nzl2X3ZJaGFsRzJjeWIyMkpWejNUYkgyd2xRcXhrN1drWmlxb3BpVUF4ZWtKb0VSNGxPdzV6V0swYlFiLUNmdG0wenBwZjRwbVN6anRRbUNlbU1FTEZXQVJ1djZZT0lvUEZsM2x1dUdtal9yeGNyWXBlQ0FvN2J6Sl92TGgzdjNuVTRfRUpOQTJ2MlhJRGNta0YyMXFMUzhRWUFrVmxNZmZIMG1ia3E5d1QxUVg3MzN4WUtYVUV3dFNucDFSdEs2Tl9scmwxbnZ3RWJfajJhZTZ4RVpqaVdRQlJKSGl2V21ldk5aSUJSbFZ5R0tmcnFReFhtWGp0N19tTm9WQ1U0N3hXR21XN3dYNVJxdFZNLVdyX2JEdnpDNFQ5cDZDdnBFVXdQX1BDdTdhdzdiWFVkd25tanFOV3Y0QkFzNW9ZSm5tQWgwMDZ4ekNIdE5WQmhrY21acGNlQmlWUUZVUHRTOXNVMUN6amdpbjVPMndrei1ZblNaWi12T0dPbUt1cVNVMEN6cVJGUEZNM3d6SzBMUWVHQjk1RFBtQWt2ZzZLbEdyOFhFbHVEczBRMjg2VHFoM0ZEVDVhem1TeXBmR2hMZWVXNmdBUHppNGZpd20yRDBTemxkRlRHQTNVVEYteEY3RFdrZTh2S2gzNlAtZGlDMDRPWHBKWUdSZ05rb3JrZjIwdzlWdGQyRWRMdjNUUjdGZ1BFdllZU3REMTdYWGZyU0I0aGZVdHdhMXdHb2x4eWN0NS1zbnFibzAxcV9wdHg1WWM2bTN4czJPWGcyMW5DOUJ4UmRyaFNxX2FwSWlXRWZPUC1RQkF5RHUtWmQ5d1NtOWNwY3ZsUDZnZHNPdHRiQmhneTFlczN6RmV5N1cwdGQ5dnRGa2swMm1kaHFKZlFXQTZiSTg3ZmNyV0JqR3g4a3FtbjFpXy1abi1qQzdYdlNtdlBjVDJtWG9CZ2J0NnhQUmRIWmRuY3lB?oc=5",
@@ -158,14 +230,6 @@
     "summary": "PCB續旺 11月營收後點將11強 Yahoo新聞 前往 Google 新聞瀏覽更多頭條新聞和觀點",
     "published": "Sat, 19 Dec 2026 16:05:00 GMT",
     "display_time": "12/19 16:05"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普曝白宮查獲極敏感文件！下令延長中國介選調查 - UDN",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFN0djYVYwdXdfXzBrdFhFS0tYY2FxMVE3ZnUyU2tUTEpVV3FTTUNkM3FhZklodUZYOTIzaGNCYzBUUnNXSHFtWW8yWnBzOVho0gFWQVVfeXFMTWhHeFJtcnhweUt1ZFltVG5KdHNpT2t3c1JPOVEyZzdqRUpHQy1YamJWWExBdHdOQWZqQzRGNVd1b1NodlhVbHlnckxwRUNRc1ZINXoza3c?oc=5",
-    "summary": "川普曝白宮查獲極敏感文件！下令延長中國介選調查 UDN 川普稱選舉舞弊與外國介選報告準時提交 會適時解密 Rti 中央廣播電臺 發現新事證？川普要求延長中國涉嫌干預美大選的調查期限- 兩岸 工商時報 川普要求白宮專案小組續查中國是否干預2020大選至2027年！他發文稱找到「極為敏感的文件，必須公諸於世」 風傳媒 白宮透明小組延任 路透︰查中國介選 自由時報",
-    "published": "Sat, 19 Dec 2026 23:44:11 GMT",
-    "display_time": "12/19 23:44"
   },
   {
     "source": "Google News Global",
@@ -254,93 +318,5 @@
     "summary": "古巴全面備戰美增兵恐難複製委內瑞拉俐落奇襲- 國際 中時新聞網 繼委內瑞拉後川普預告古巴2年內迎戲劇性發展！｜川普經濟制裁施壓古巴「某些政權即將垮台」｜相隔11年中國再現MERS疫情！疾管署提升新疆旅遊疫情警示｜2026/12/19 中央社全球晚間新聞 中央社 CNA 古巴總統：不願與美交戰侵略者 將面臨人間煉獄 Rti 中央廣播電臺 CNN爆美軍高層本週開會討論對古巴動武！古巴總統稱已做好「戰場」整備，警告侵略者將面臨「人間煉獄」 | 中央社 | 新聞 風傳媒 美收緊制裁古巴擬比照馬杜洛模式- 國際 旺得富理財網",
     "published": "Sat, 19 Dec 2026 06:17:48 GMT",
     "display_time": "12/19 06:17"
-  },
-  {
-    "source": "Google News Global",
-    "title": "貝森特、盧特尼克大和解？川普：雙方已化解對中晶片出口分歧 - 鉅亨網",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GN0ZBSGNROXVDWHJBYXJvaWtIUXVpYlZxaTEwYTZfZU5mQWdLS1dhUDVoNlZhMU9wQV85djJGLUh5UmV3b25mNHNTRjJwS1U?oc=5",
-    "summary": "貝森特、盧特尼克大和解？川普：雙方已化解對中晶片出口分歧 鉅亨網 盧特尼克聽證會神救援輝達！專家揭5大重點 對比黃仁勳：2人氣場完全不一樣 Yahoo股市 華府聽證會揭晶片流向疑雲：禁運產品疑掛名台廠流入中國算力中心 Rti 中央廣播電臺 商長與財長為輝達風波互槓川普召雙方面談滅火| 國際 中央社 CNA 美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延 經濟日報",
-    "published": "Sat, 19 Dec 2026 05:20:03 GMT",
-    "display_time": "12/19 05:20"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普真對習近平說「不支持賴清德」？旅美學者揭「答案在這事」：若沒有台灣就該擔心了 - Yahoo新聞",
-    "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPNUVtdXQ5MnV6dFEzVXdqSnF6N2VDeFRfdDZxeDBBRS01VGxHRXFfcHVkSEtzT3lOVjhxcHVyX3hrbmZJdWVsTVVkTmdGN2hBcDNSeEd3T0piUi02Vl9kUG8ySjRpcGw5YmgyS21EUGVhc3lfZ0VTV25tQ3ZMQjBvTUpjcUtrNDlzMU9fTEo1QmhMZWprUzRtOWxpVTFhTFRuNEsxYTlDekw2VzUwTEQ1RkM4UWZJRTY0NWkzOGhhNlBrVUlIbkxndkh1Wko5LUZDM0h3VkNGcTVTd2JQZUF5ekVReWxkME5HWWloaXdxMThmVWQ1QklEaTJpSmlSV0s1enN3ZUdlWHJvWXB5RjdvdjV0QlVadU83ZXJvcXhFZVN1NWIzN0hFN2tZX1lGWll0MkV4VUpJNGkySlFGN19rTWV0RUtlRlpUczJ6bEcyM3kxdnZvZWZjdV80cUlCUUZxRmpHM0trVHBMZGMtajBSX3ZDVkYwSXIxRkdsUGJaOVBTcDNnaUtiMWg2R2tsX2FRM2pIQ183RUF4WVQ1WEtVM3JCM25nX1VHdXowR0djcTNiX3NzWGVLXzdPZDZHV3ZqVUpxeEJRZWdxS2hDQUFJRV9PV01JVTh5c3NsQmlDVllQTHl6bXg4MEk4WHh5M2hM?oc=5",
-    "summary": "川普真對習近平說「不支持賴清德」？旅美學者揭「答案在這事」：若沒有台灣就該擔心了 Yahoo新聞 美中台博弈／川習四會後的台灣議題 浮現兩個懸念 聯合報數位版 川普真對習近平說「不支持賴清德」？旅美學者揭「答案在這事」：若沒有台灣就該擔心了| 李瑋萱 | 新聞 風傳媒 自由廣場》通稿塞川普嘴／川習四會無共識 北京偷渡立場沒用 自由評論網 川習四會與G20峰會 美中競爭下的全球經貿賽局 Rti 中央廣播電臺",
-    "published": "Sat, 19 Dec 2026 04:15:46 GMT",
-    "display_time": "12/19 04:15"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普威脅李在明：若無法談妥貿易與軍費分攤「將撤掉駐韓美軍」 - Yahoo新聞",
-    "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPcWlSeHJfd0pKN0U4U0VMQVZjN1QyeGJrOUo3dGJ5VkY4WXVMWk9ibmp0R18wLVhGZFBoQ2p6TjhQOXRSSkpGRldWSlJySnFNNjdpZm0xWTdlSnBKZ1JnT0x1Qk04LWwybnJTcEtMRTc3TDZJb25ldWREeWU5eVNzUTNyUVVQSFFvbVVhTmZLNzBTTk50ZVZlSVUzLXFOdTJ0cEFzSWhIc1VaczVPRjlsajlFSU9QTWE3Vmx4WmZGSVo2ajZFVEVuRVRyUE8xTm5VeGwxV0JsWE1OWlhIbTV6U1dlZ205dFJ4MVJBX3pGQm93M2o2NTB1NE5rUmFvbmRIckpYTXMwSWMzNkRDcHRjTEJ0OUd2RGUwaTczTjRKR0ZhbWN3UURJUXp4Q2FmLUJPZ0I4a2dOWjVsRWtxNjVra2R1aGE4VXoySGtsbVdrMGtjbmdxcG9yZElBRm9EbzJKcmczeTRGeEFIMkJXbFJNMHJHOXF5QTFNcjhkQnAzQ2M1SzlYQnFicFVKTXJidw?oc=5",
-    "summary": "川普威脅李在明：若無法談妥貿易與軍費分攤「將撤掉駐韓美軍」 Yahoo新聞 川普不滿對韓貿易逆差 揚言撤駐韓美軍聞 中央社 CNA 川普揚言「撤駐韓美軍」！四會李在明 不滿對韓貿易逆差 UDN 川普稱明年會金正恩 盼南北韓對話 中華新聞雲／中華日報 影音／川李會氣氛尷尬！川普當面嗆「不付錢就撤軍」 還要見金正恩 TVBS新聞",
-    "published": "Sat, 19 Dec 2026 02:12:20 GMT",
-    "display_time": "12/19 02:12"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普會李在明威脅撤駐韓美軍！稱貿易若談不攏只好離開 - 自由時報",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Skcxb1NCazk0N3psSDVWSUZESG9TZXA1M1A1QlRaaUp3YTBKUkFQUVFraG0xWnZKMFlydG93Yk5oc1hQRGNJOUItS2N3SGxGYi1NbkY3cE5HcUJoMThiYWh4ZjBwd9IBa0FVX3lxTFBhRjJUeEY0dGhFZlBfYnZiX1dzTVMtb3VqcXZKVmxfSUJHb0dpSHJsRFptNnB3S2xyOGhpRTd6bDJOdkZadkxPUGVROWY1X1p0U0JEZVRYYnJ4WDQtUEdiazlGY0tQTkw2OVRB?oc=5",
-    "summary": "川普會李在明威脅撤駐韓美軍！稱貿易若談不攏只好離開 自由時報 川普會李在明 美方著重對韓貿易逆差、駐韓美軍| 國際 中央社 CNA 川普揚言撤駐軍促韓改善貿易順差- 國際 旺得富理財網 川普揚言「撤駐韓美軍」！四會李在明 不滿對韓貿易逆差 UDN 川普稱明年會金正恩 盼南北韓對話 中華新聞雲／中華日報",
-    "published": "Sat, 19 Dec 2026 01:59:10 GMT",
-    "display_time": "12/19 01:59"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普稱晶片中國製造美方澄清：對台政策、半導體政策沒有改變| 政治 - 中央社 CNA",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XM1M1dGx5emNZZHNBQTk3aXFuNnBISzNuZ0ZlSGtWalBLeVZ3UjJjYXNqYzkxcmdQX0ZfR1BOcXJPRVBoMFdkX2tCS0dlNGhCWGFLbWJ6R1ludllqVDVZ?oc=5",
-    "summary": "川普稱晶片中國製造美方澄清：對台政策、半導體政策沒有改變| 政治 中央社 CNA 台製晶片川普稱中國製造 學者：恐刻意非口誤 凸顯美國優先急迫性 UDN 川普談台灣晶片稱「中國製造」 外交部回應：錯誤論述 Yahoo新聞 影音／疑將臺視為大陸一部分？ MIT變MIC 川普稱晶片「中國生產」 TVBS新聞 12/19國際晚報｜川普改口稱台灣晶片「中國製造」、美黑名單列台灣10企業2個人、日經指日方勸阻川賴通話| 國際中心| 新聞 風傳媒",
-    "published": "Sat, 19 Dec 2026 01:59:00 GMT",
-    "display_time": "12/19 01:59"
-  },
-  {
-    "source": "Google News Global",
-    "title": "手上沒多少錢也能布局！杜金龍點名3檔銅板股「最低不到25元」 教戰套牢族攤平攻略 - FTNN 新聞網",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXTFp3bnYxT2p4Q19QWnVKZjZ1RnJQVko1VS0wLVhjTnNvR1RETUpfOElkNkRGcURESlRJMWZUVjdSXzZiMTdYVUtTUQ?oc=5",
-    "summary": "手上沒多少錢也能布局！杜金龍點名3檔銅板股「最低不到25元」 教戰套牢族攤平攻略 FTNN 新聞網 台股強彈是W底？ 杜金龍點「14檔黑馬」迎補漲行情 Yahoo股市 台股下週有望戰4萬點 分析師點名「14檔」值得追蹤 TVBS新聞 挑戰者》謝晨彥︱漲多震盪 大盤年底拚40K 工商時報 創意、世芯、聯發科誰領軍反攻？杜金龍點名「一盞明燈」：若創新高台股有望重返5萬點- 上市櫃 旺得富理財網",
-    "published": "Sat, 19 Dec 2026 00:50:00 GMT",
-    "display_time": "12/19 00:50"
-  },
-  {
-    "source": "Google News Global",
-    "title": "川普稱台灣晶片「中國製造」！外媒質疑混淆兩岸定位 | 國際要聞 | 全球 - NOWnews今日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxUEk3Z09ZV2VsYnhVT3l1clVZZGhyTmxWMW1sTXdTMU9NampCXzBIZERiX1pDandSRW85dlZCM0FlTmhtODJaV19yWHU?oc=5",
-    "summary": "川普稱台灣晶片「中國製造」！外媒質疑混淆兩岸定位 | 國際要聞 | 全球 NOWnews今日新聞 外交部：台灣製造深獲肯定台美溝通管道順暢互信良好| 政治 中央社 CNA 川普稱台灣晶片中國製造惹議- 日報 工商時報 學者：口誤機率小 向習釋善意交心 中時新聞網 川普拿台灣替盧特尼克解圍？華府各界更緊盯走私醜聞與出口管制鬆動 Newtalk新聞",
-    "published": "Sat, 19 Dec 2026 00:33:19 GMT",
-    "display_time": "12/19 00:33"
-  },
-  {
-    "source": "Google News Global",
-    "title": "美股｜四巫日大逆轉！4大指數連3紅 Anthropic暴衝近13％ 台積電ADR逆勢收黑- 國際 - 工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZDVCWHBiOEZOem1lYkdENTJaeGJ3RUJpRmdRUHZEZlM4ZWh1dlVFRFljQ2xnMzdORmgtSzR3aVlQLTdXYWNYcllMa3BCTTR1bnAwUXgxYmFXdTdwUGVv?oc=5",
-    "summary": "美股｜四巫日大逆轉！4大指數連3紅 Anthropic暴衝近13％ 台積電ADR逆勢收黑- 國際 工商時報 費半2天狂飆15％竟是空頭警訊！華爾街翻出網路泡沫歷史 逾8成案例最終再破底 Yahoo股市 AI前景疑慮緩解 美股連3天收紅 中央社 CNA 半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈 鉅亨網 美股紅通通耶誕行情暖身- 日報 工商時報",
-    "published": "Sat, 19 Dec 2026 00:26:00 GMT",
-    "display_time": "12/19 00:26"
-  },
-  {
-    "source": "Google News Global",
-    "title": "國安基金僅5000億元難成「擋土牆」？謝金河贊成調高額度：銀彈不足如何守住攻擊？ - Yahoo股市",
-    "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPM1I0TThOX3VzcHBrMndiZUFpMDdKdGNKSU1rWEQzVmNBNUdkQzRBS29JVnlFSzgxYWhaR2V3NDYtdDFNdktxQ2Q0NnhjU1gwX3RHeVV3Sl9wbWd0TGhSZjBhNERYZkdyVDhIY0kwX0ExOFEzUlFjWXVxbGZLSXVwX0M0aHltUlA5V0hLYk00Rzg5X0xDM0FRVWN2dndObFVYMTJKZVpYZ3plZDNPYlc1RVJQMWNIYmFaNFU3emgyOHVuMUZVUlZHa0lvZmU1MmRxVmF4bjdjY2RkNGNaaHR1WWFEWWlMUGFfVUlzSEY4YTZ2RWRoUlBrTXpFWG8xTjJJMVRTRllvWVh4WDVFbWJGTjZjLWZhNEF6RUNIVDRSWkMxZkFsX25QRnhIRzVJOTg4WGhkVE4tSXpNUnlfZWxjeVBNelVESXlPX2k1b2pIMktyUFRucGc1NGlTVnNFREhMZDU3R0VEcnphTV9JMWg4VHlISnROWjRDeG9YSU1UNnMtaFctSnRVUFBUUWpCSWNWTEVSNzE1QmpQVm9ncHFFdy12WTAyUFE0VlRVc1NwZzdFRXNTZm9Jdi1SNGljSUl0WUhLelgyNHc4YzU4bjFhTjJ2MWpFRndn?oc=5",
-    "summary": "國安基金僅5000億元難成「擋土牆」？謝金河贊成調高額度：銀彈不足如何守住攻擊？ Yahoo股市 金融戰略須攻守兼備| 民意論壇| 評論 UDN 外資選前賣超2兆爆華爾街大咖賣的！謝金河：總統大選台股恐遇更可怕禿鷹襲擊，國安基金僅5千億如何擋？ 今周刊 台股市值增15倍！國安基金難當擋土牆 謝金河挺調高額度 自由財經 高點護盤恐遇泡沫？國安基金擬擴編至兆元，學者警告：規則不清「錢越多、風險越大」 TNL The News Lens 關鍵評論網",
-    "published": "Sat, 19 Dec 2026 00:08:48 GMT",
-    "display_time": "12/19 00:08"
-  },
-  {
-    "source": "Google News Global",
-    "title": "影／川普再被問及川習會涉台談話 稱幾乎沒談台灣、樂見兩岸和平 - UDN",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3Y0ItUFlpdkdIY1JtaTFENFFLZWZiMW5JMktmU3F2aHBBVVZJNEJPTUdVRnZSNEVVR2w5RU1OT2F1MGw0NVY1M2luTC1RczJC0gFWQVVfeXFMT09zbzAwUENVX2VxVE95VTBaQ25jRUd2WXlyQnB2WUZDRlZfSFUtLXVvOXNmdUlma1F2ay1EOWkyMTdnTURkcVRvam9BZmdvYWdzQ3hQS1E?oc=5",
-    "summary": "影／川普再被問及川習會涉台談話 稱幾乎沒談台灣、樂見兩岸和平 UDN 川普狠打臉中國官媒：川習會幾乎沒談到台灣議題希望兩岸和平｜要求南韓支付更多軍費並平貿易順差川普威脅撤駐韓美軍！｜川普稱與金正恩關係良好預計明年會面｜2026/12/19 中央社全球午間快報 中央社 CNA 自由廣場》拆穿北京假共識 台日應再確認立場 自由評論網 川普真對習近平說「不支持賴清德」？旅美學者揭「答案在這事」：若沒有台灣就該擔心了| 李瑋萱 | 新聞 風傳媒 美中台博弈／川習四會後的台灣議題 浮現兩個懸念 聯合報數位版",
-    "published": "Fri, 18 Dec 2026 23:54:43 GMT",
-    "display_time": "12/18 23:54"
-  },
-  {
-    "source": "Google News Global",
-    "title": "台股下週迎多頭？台指期盤後強拉842點 台積電期貨同步走高 - Yahoo股市",
-    "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPVU9WaW9OQXU1ZDQ4NVZiRktqSXRaYkdLZmJjNUp3aEE2akZabTFRdmpHbWRmakRrakNic2l6Ti1QNUhKQWtRNUtPcFJqYjVJbmV1Sm96ZTVza3lLV3ptMmp3d3pGUXJIQzhCeG1QMERGdVRZMmxMWGVPSmhNQU5GWmF4V3NMZFJ3aXkxa1U0R1F3WExwY0luX2pUS3JVMEhQdUdBa1NoVTIxU2xidDZ5OVdRUWV6MEc2cUJmN0dhUkhXdXRtNk9WU3VzWkJZREZyc2Yxd1RrbENmbXM0ZldERUxMQ2RDaDVwenRUWnpTandSTF85NHV6eWtEalBqRENsWWs2UXpiVkQ2bzlNX1ZfXzd4Znl1cGk4dDZoTG1FUTZXa0ZYN0poY19sZ3lEN2VGMWZsTFpMX0wtUVItUFAzLVlua0I5UE54NmJobnhKVUc2cERVNmVBM2NXR0NoRW5xS1lHd1ZySEllVldSVW1FTEtuQk4xMDZNeDV0UnMzQUJLdw?oc=5",
-    "summary": "台股下週迎多頭？台指期盤後強拉842點 台積電期貨同步走高 Yahoo股市 3萬9曇花一現台股爆兆元量守住紅盤！營建股、機器人軍團輪番亮燈萬元紅包拚農曆年前報到｜Yahoo財經掃描 Yahoo股市 多頭氣盛 台指期夜盤再登39K大關 UDN 盤後／攻不上40K小漲170點還一度翻黑 戰犯是它 三立新聞 科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代 鉅亨網",
-    "published": "Fri, 18 Dec 2026 23:45:00 GMT",
-    "display_time": "12/18 23:45"
   }
 ]
