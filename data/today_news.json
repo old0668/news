@@ -2,12 +2,44 @@
   "date": "2026-12-24",
   "news": [
     {
+      "source": "BBC Business",
+      "title": "US-China trade truce extended by six months, Bessent says",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published": "Wed, 23 Dec 2026 23:38:51 GMT",
+      "display_time": "12/23 23:38"
+    },
+    {
+      "source": "Google News Global",
+      "title": "台股今天拚反彈？台指期夜盤強彈近800點 台積電期貨收漲2.65% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNZzdCazduckdVaFFldzM3TnM2VG0zZ3pkRHpZSlVzVDFmMmxkdUtxcGFxNXNRaVQzeHRwV1B3M0huenFwT2lFTlk5dTZuQkZvZUFqcGlXLWlkVnJNb2VpdXY2VU1ldEdULXZTNUwzQjVYU1kxNm8zTG56dG9iNnRPWlpSM2V0dE9FcnVUMHZMTkRJRnAySkh3czdac3VVUUE1TjNZUlZFRTJ4dGRMaS0yVUN5VlhMUTNtWndUTDhmRnk3a05OQWJjaHQybEFsTUtYLW5Xbk40YTRnYUl1Qk5vUXQ4aW1WLUtObVRtY085NlpqUGJrX3Z6R2tyT29UZTZfMW5VS1d6VEEtUENlTTEzRkZPLWRDclZQd0o0UGxnd2dQeWNzNGVyU19ZcFJtMWlTaGl3UEhBZXNZQzhtbDdnenRZWDlaalNGaGRLTUZja2M4MDNvdmxVT0xoQkxydkNVR0ppcU9TbXczQ2c0NnJjY0JNLWoyeTAxNWNn?oc=5",
+      "summary": "台股今天拚反彈？台指期夜盤強彈近800點 台積電期貨收漲2.65% Yahoo股市 台股有救了？台指期夜盤狂飆798點 今日開盤有望反攻 | 民視新聞網 LINE TODAY 輝達發功 台指期夜盤上半場一掃陰霾 UDN 2486 一詮- 早報丨PCE創三年新高卻被尾盤利多蓋過？台積電ADR很冷靜- 股市爆料同學會 CMoney TWA00 加權指數- 夜盤拉！日盤殺！ 夜盤美國人賺錢！ 日盤台灣人賠錢！ 政府基... - 股市爆料同學會 CMoney",
+      "published": "Wed, 23 Dec 2026 23:30:00 GMT",
+      "display_time": "12/23 23:30"
+    },
+    {
+      "source": "Google News Global",
+      "title": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPSk9Pc1hXTzJPWDRVdklBemxxSGNrNU5wamhpdXNZUWpTY3F2T3Rjd0Zzcmt6NVRiakVfUzk2bGgyaVN4MXREcDlZTFRfUExSalN5cEZiMklraDlGQkhWeUJ0UG13YW03bDlLeE5ObV9ocnlaOTZDdFdRWXRnV0d3ekVaTTF4QXhVdWZ3dFU4NklTd2FEV0kxUkIwQ19OSXBWNDdoMDhJTFF1bGN5VUlCMGZyUV96ZFN2N0h0NTB5dkJYd2VJam5RQ1EzTWRuRFRQaEFWTFZHQVUtRFBhMGxnNlAyNlZYSENMSHpwYjUwVHFobkdYbHlFdmc5azVlN01rRzBVcFdfMEVWSlNyLS1nWVNLTFFESWMweFFzdUxnTnJSc3JwZnhZaGtkRTZjVHBIRnR6eEg0cGxsbHM2WVppcUJWZ0VWWXo1MVBIdkVlNDZMejUzVHQybmRzVWpweUgyTzRJQW1qb0NsWk9ENHNUZGhsRXJEN3owMXNoWHpfNjE?oc=5",
+      "summary": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點 Yahoo股市 美股耶誕行情報到！道瓊重返5萬點、輝達漲逾4% 台積電ADR同步收紅 Yahoo股市 美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN 耶誕行情有望！輝達反彈、美中貿易休戰延長 美股道瓊重返5萬點 | 國際要聞 | 全球 NOWnews今日新聞 《美股》耶誕前那指揚費半、Anthropic逆勢承壓- 新聞 MoneyDJ理財網",
+      "published": "Wed, 23 Dec 2026 22:13:50 GMT",
+      "display_time": "12/23 22:13"
+    },
+    {
       "source": "Google News Global",
       "title": "輝達發功 台指期夜盤上半場一掃陰霾 - udn",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZQTJ3eHBpQmg2bDVJNmVDR2ZPTFRPUDBvTkFwX1BTY0tISHE3RGI4aXJpTl9PWGdYOExzWGJVUXkzWktuX1dpMnZVU2NzNFNr0gFWQVVfeXFMTXRoT2tZVGNBejdVb05kUGlvNk5mMDJpMEMyT3ZjMmF4cDJ2U2ZBZVpObFRhRVVfSkcxV0dNMHd1MllHYkV5Vm9zX2k2Y1hyN3UxTTBSZFE?oc=5",
       "summary": "輝達發功 台指期夜盤上半場一掃陰霾 udn 《美股》耶誕前那指揚費半、Anthropic逆勢承壓- 新聞 MoneyDJ理財網 BiyaPay美股觀察｜美股四連漲，輝達走穩，Anthropic納指100首日回調釋放什麼信號？ 鉅亨號 耶誕行情迎戰死亡交叉？美股多收漲 市場仍憂心AI、利率前景 | 國際要聞 | 全球 NOWnews今日新聞 美股週一盤中走揚 標普500與那斯達克挑戰連四紅 Yahoo股市",
       "published": "Wed, 23 Dec 2026 19:29:03 GMT",
       "display_time": "12/23 19:29"
+    },
+    {
+      "source": "Google News Global",
+      "title": "台股盤中》台積電大漲75元！指數狂飆944點至38215點 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TRUhZVU11MWlkOE1uaE9rZTg1Mk9HX3FUWEt0VHcxVWNidXRyaEVXQ2FibGRiQ3dHTDRvZlVxZHctbjM3QjNhWldpckJzd0tvV01UYVFoOGdkZm1VeDVv0gFkQVVfeXFMTVp5SkNPQlhfRmp2djZoTU5LWWVjSVlrcHl3VEVHSzdYMnZaNTA0dm1kcnQzM1lWVXFCZDV4aFM2T1hQTmNhQWFwOHJLdV80LXl1YXBITVlnczZtdVlYd2pRd2tMSQ?oc=5",
+      "summary": "台股盤中》台積電大漲75元！指數狂飆944點至38215點 自由財經 台股漲768點沒血腥聖誕節！陳嘉偉空襲「這檔」卻直衝漲停 47檔攻頂奇鋐、健策狂吸金 Yahoo股市 盤後／平安夜報喜台股漲944點 成交量低迷但11檔有戲 Yahoo新聞 台股耶誕行情量縮漲768點收復38K！機器人狂飆、矽光子兩樣情- 證券 工商時報 中美貿易休戰送聖誕大禮！盤中彈逾900點重返3萬8「資安、庫藏股族群全線噴出」老手潑冷水驚吐保命3字訣 旺得富理財網",
+      "published": "Thu, 24 Dec 2026 03:20:00 GMT",
+      "display_time": "12/24 03:20"
     },
     {
       "source": "Google News Finance",
@@ -26,20 +58,28 @@
       "display_time": "12/23 16:51"
     },
     {
-      "source": "BBC Business",
-      "title": "US-China trade truce extended by six months, Bessent says",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "published": "Wed, 23 Dec 2026 23:38:51 GMT",
-      "display_time": "12/23 23:38"
+      "source": "Google News Global",
+      "title": "反制美晶片管制新法！傳中國擬祭「稀土全面禁運」 鎖定外國製晶片設備 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPdHIzalJQeGdQLWxHOW9LSHZodjRFZ1V2eXc2NWRBRDhLaXdTVnZzdE9QRjdKRnpwNU9tQzh4LTFKaDlmN3RhQnUzYjd4Q0xYaUgteWxmN1RmTkRlSjFqa1lHYXptVW5kY2JtbTdMb255ZElqMnNxRlJiOTlJZHg1YUNNY1BlOGZ5SVdTZ3ZLWjh5STFKcS1DSUpDRVZuTTl6UV9lWWpfWk4xeklnSW5SU1Fuc2Q3TzlpdVRRMnh6aDZhRm9wOVJvU2pGMzQ1eGJjMnpYYU4wMTdXYnljYndSbW10TkVWaGwtOFpycmMyMk1UNFlaUTA3WFJhYjhDLW1UWEEwRGIxX2p3NHJRZ0kyRHlXQ0QxVGItbEM2cDBCcEJxV1RKSElOeWtuZTl5c0tsUkM2WkR1OWR0NDMyTHk4a0tMYWtaQ3RzeVZmSWRvLXFUbVdtOGlKa2ZaWjNnQm9vWUd3WWx1REVlTHVwWjRlQmRkT0FzM2ZQaHkxdzZpVktISGNLeW9jUDU5WElycWV1dWx1R2tyeVgxalltbjlvamZoblFDZmtrck5oQnpGY2JRaXhQanl0aGpyZw?oc=5",
+      "summary": "反制美晶片管制新法！傳中國擬祭「稀土全面禁運」 鎖定外國製晶片設備 Yahoo股市 川普面對晶片出口管制法案陷兩難參院休會期開會防失效| 國際 中央社 CNA AI 禁令升級 一圖看清台灣供應鏈機會與風險 經濟日報 怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制 TechNews 科技新報 「台灣沒被攻擊」川普憂晶片管制激怒中國，北京3張王牌曝光 天下雜誌",
+      "published": "Thu, 24 Dec 2026 00:33:45 GMT",
+      "display_time": "12/24 00:33"
     },
     {
       "source": "Google News Global",
-      "title": "台股今天拚反彈？台指期夜盤強彈近800點 台積電期貨收漲2.65% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNZzdCazduckdVaFFldzM3TnM2VG0zZ3pkRHpZSlVzVDFmMmxkdUtxcGFxNXNRaVQzeHRwV1B3M0huenFwT2lFTlk5dTZuQkZvZUFqcGlXLWlkVnJNb2VpdXY2VU1ldEdULXZTNUwzQjVYU1kxNm8zTG56dG9iNnRPWlpSM2V0dE9FcnVUMHZMTkRJRnAySkh3czdac3VVUUE1TjNZUlZFRTJ4dGRMaS0yVUN5VlhMUTNtWndUTDhmRnk3a05OQWJjaHQybEFsTUtYLW5Xbk40YTRnYUl1Qk5vUXQ4aW1WLUtObVRtY085NlpqUGJrX3Z6R2tyT29UZTZfMW5VS1d6VEEtUENlTTEzRkZPLWRDclZQd0o0UGxnd2dQeWNzNGVyU19ZcFJtMWlTaGl3UEhBZXNZQzhtbDdnenRZWDlaalNGaGRLTUZja2M4MDNvdmxVT0xoQkxydkNVR0ppcU9TbXczQ2c0NnJjY0JNLWoyeTAxNWNn?oc=5",
-      "summary": "台股今天拚反彈？台指期夜盤強彈近800點 台積電期貨收漲2.65% Yahoo股市 台股有救了？台指期夜盤狂飆798點 今日開盤有望反攻 | 民視新聞網 LINE TODAY 輝達發功 台指期夜盤上半場一掃陰霾 UDN 2486 一詮- 早報丨PCE創三年新高卻被尾盤利多蓋過？台積電ADR很冷靜- 股市爆料同學會 CMoney TWA00 加權指數- 夜盤拉！日盤殺！ 夜盤美國人賺錢！ 日盤台灣人賠錢！ 政府基... - 股市爆料同學會 CMoney",
-      "published": "Wed, 23 Dec 2026 23:30:00 GMT",
-      "display_time": "12/23 23:30"
+      "title": "對晶片管制法有疑慮…川普進退兩難 憂引發貿易戰 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSHNoSDRGWElZSlJXRU9iNnY5c0pkU21VR3gzcV8teXNLVUpTR0J1LXpEMUtJUjkxVUNQMUdFaDc2bmpkVVQxQlVGOXRjbzdW0gFWQVVfeXFMT19kNVVQRkhxVnQ1VlFBRHk5cFA0cG9xNWJZeHNyMWRNT0FkektVTmhIaWVkNV9xRDJxS3g0VVNiX3dNTTVENTloRFV1R3JucS1IV0ViYnc?oc=5",
+      "summary": "對晶片管制法有疑慮…川普進退兩難 憂引發貿易戰 UDN ASML遭美升級晶片管制波及！傳將遊說國會鬆綁 憂中國加速仿製曝光機 鉅亨網 簽或不簽？川普批AI晶片新法傷產業 參院休會期開短會防「口袋否決」 自由時報 管制科技出口 川普：再看看 警告將傷害產業並引發貿易戰 經濟日報 ASML反對美晶片出口管制盼爭取維修中國設備及個案許可- 國際 工商時報",
+      "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+      "display_time": "12/23 16:00"
+    },
+    {
+      "source": "Google News Global",
+      "title": "美議員示警：若對古巴動武 恐讓中國有理由攻打台灣 - 東森新聞",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LaWJPMW1RRFJJS1VuUjFGcXlBcjZZZUVaODg4TWxDa0JORzlrODFYVGcyTFlNdjVpTUxVcWFSMDdiSTlCTmxyMzE3QnM5a2V0NGx3?oc=5",
+      "summary": "美議員示警：若對古巴動武 恐讓中國有理由攻打台灣 東森新聞 美擬襲擊古巴？官員稱川普尚未拍板 古巴反嗆「有種就來」 udn 美遲疑出兵古巴 川普：沒石油「打了沒好處」 工商時報 美媒爆料：美國或發動秘密襲擊| 國際 鉅亨號 美國制裁古巴太陽能進口商 拉美綠能布局捲入美中角力 PChome Online 新聞",
+      "published": "Wed, 23 Dec 2026 23:12:00 GMT",
+      "display_time": "12/23 23:12"
     },
     {
       "source": "Google News Global",
@@ -51,11 +91,19 @@
     },
     {
       "source": "Google News Global",
-      "title": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPSk9Pc1hXTzJPWDRVdklBemxxSGNrNU5wamhpdXNZUWpTY3F2T3Rjd0Zzcmt6NVRiakVfUzk2bGgyaVN4MXREcDlZTFRfUExSalN5cEZiMklraDlGQkhWeUJ0UG13YW03bDlLeE5ObV9ocnlaOTZDdFdRWXRnV0d3ekVaTTF4QXhVdWZ3dFU4NklTd2FEV0kxUkIwQ19OSXBWNDdoMDhJTFF1bGN5VUlCMGZyUV96ZFN2N0h0NTB5dkJYd2VJam5RQ1EzTWRuRFRQaEFWTFZHQVUtRFBhMGxnNlAyNlZYSENMSHpwYjUwVHFobkdYbHlFdmc5azVlN01rRzBVcFdfMEVWSlNyLS1nWVNLTFFESWMweFFzdUxnTnJSc3JwZnhZaGtkRTZjVHBIRnR6eEg0cGxsbHM2WVppcUJWZ0VWWXo1MVBIdkVlNDZMejUzVHQybmRzVWpweUgyTzRJQW1qb0NsWk9ENHNUZGhsRXJEN3owMXNoWHpfNjE?oc=5",
-      "summary": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點 Yahoo股市 美股耶誕行情報到！道瓊重返5萬點、輝達漲逾4% 台積電ADR同步收紅 Yahoo股市 美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN 耶誕行情有望！輝達反彈、美中貿易休戰延長 美股道瓊重返5萬點 | 國際要聞 | 全球 NOWnews今日新聞 《美股》耶誕前那指揚費半、Anthropic逆勢承壓- 新聞 MoneyDJ理財網",
-      "published": "Wed, 23 Dec 2026 22:13:50 GMT",
-      "display_time": "12/23 22:13"
+      "title": "美股｜輝達漲逾4％ 領漲晶片股 道瓊重返5萬點 Anthropic強彈近11％ - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbDhwOGFkUERORkFUVTRVSVh3UlVpM0YxcEIyNUpiczVNZEk3VF9wX25kRXdhN1R1bmFoak9zc0xnWll2ejhMQkd2cXdiREc3bWN2aGRYQkhhU3BMeWRj?oc=5",
+      "summary": "美股｜輝達漲逾4％ 領漲晶片股 道瓊重返5萬點 Anthropic強彈近11％ 工商時報 美股耶誕行情報到！道瓊重返5萬點、輝達漲逾4% 台積電ADR同步收紅 Yahoo股市 美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN 耶誕行情有望！輝達反彈、美中貿易休戰延長 美股道瓊重返5萬點 | 國際要聞 | 全球 NOWnews今日新聞 《美股》耶誕前那指揚費半、Anthropic逆勢承壓- 新聞 MoneyDJ理財網",
+      "published": "Wed, 23 Dec 2026 22:46:00 GMT",
+      "display_time": "12/23 22:46"
+    },
+    {
+      "source": "Google News Global",
+      "title": "外資平安夜前夕輸血百億！連4天撿便宜00712、單日敲進萬張 「2檔正2ETF」齊進補貨名單 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNU3ZwTktIdlVnU19MakFIeGk0eVprMEhRc196WW5yaVdkSlZpUXFhQ0FIdU04RlJ6UkZZS0pQbHIza1hZVlB0NTdNcWt3Vnp4dEt0SkFqRXg1OTRlUjJ6aEpzNFpLNzNfd2Q3ZmpUcTRHRVF0b1JOdnlIOV9QaUExX09la2hQTUk4ZW9UNEZsUVNaTFd6SmVROUVoYkltWmxadE5TcklvdkVsM2lwRW5IZVNWY2hnb0doOFp3UkNqd3FkdW40V25EXzE4V0tJQVVuamFBV3ZZc3plOWpOcFg3Y2J0bTdmelMzRHVKZTgySERZNjQtbENFMVY5eU1oWkJmbDhKVnYzUGNsTF91dDlCaTlwRjNhLXdxQnhJUi1qX0UyWVBocnIzYW1CM3BQRlhCX0wzaVhtRTFCQTJKOG9lbV9TaGx3dkdGM3dEOWVLWFl2cUp5MVVGUG1rcWM5SlJqbG0zcmtHVGxpWlUtWlRISDJMNDRqckViUE9NMlpLNXlnUHJnR091UDJFT0NmQ3lSamFoUjQzWVNkTGNyeVpFTHFIOVZKZ2RMX3d4SEpwTlByQ3NOZWRpdTVZd3RVb2xOVVFBQ0RnYUdyZjRKbEx2cDYtUU1KbEk?oc=5",
+      "summary": "外資平安夜前夕輸血百億！連4天撿便宜00712、單日敲進萬張 「2檔正2ETF」齊進補貨名單 Yahoo股市 外資趁低撿便宜！押寶名單「金」光閃閃 這「電子股」獲買2.7萬張成最愛 Yahoo股市 47萬股東笑了！0056棄嬰變外資新寵 「這檔」狂敲13.98萬張 自由財經 投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2% UDN 投信狂倒3金控39萬張！外資折價全接了「國家隊護盤名單也曝光」聯手內資搶這1檔通路股- 上市櫃 旺得富理財網",
+      "published": "Wed, 23 Dec 2026 14:15:00 GMT",
+      "display_time": "12/23 14:15"
     },
     {
       "source": "Google News Global",
@@ -83,19 +131,19 @@
     },
     {
       "source": "Google News Global",
-      "title": "對晶片管制法有疑慮…川普進退兩難 憂引發貿易戰 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSHNoSDRGWElZSlJXRU9iNnY5c0pkU21VR3gzcV8teXNLVUpTR0J1LXpEMUtJUjkxVUNQMUdFaDc2bmpkVVQxQlVGOXRjbzdW0gFWQVVfeXFMT19kNVVQRkhxVnQ1VlFBRHk5cFA0cG9xNWJZeHNyMWRNT0FkektVTmhIaWVkNV9xRDJxS3g0VVNiX3dNTTVENTloRFV1R3JucS1IV0ViYnc?oc=5",
-      "summary": "對晶片管制法有疑慮…川普進退兩難 憂引發貿易戰 UDN ASML遭美升級晶片管制波及！傳將遊說國會鬆綁 憂中國加速仿製曝光機 鉅亨網 簽或不簽？川普批AI晶片新法傷產業 參院休會期開短會防「口袋否決」 自由時報 管制科技出口 川普：再看看 警告將傷害產業並引發貿易戰 經濟日報 ASML反對美晶片出口管制盼爭取維修中國設備及個案許可- 國際 工商時報",
-      "published": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "display_time": "12/23 16:00"
+      "title": "台股慘跌逾1400點 外資反手轉買103億元、大舉加碼金融股 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IRlk4dDFBcXZ1VUlGdjc5YlZvb052TmVfLU4wb2t2X0Y5dG5RWWdqV2lENnNTcGxaN19VR3Vqcm1OTkdJQ0xta2VYLXl3am8?oc=5",
+      "summary": "台股慘跌逾1400點 外資反手轉買103億元、大舉加碼金融股 鉅亨網 【Follow法人】外資逆勢買超103億元！狂掃華南金近14萬張 續砍鴻海、廣達 Yahoo股市 台股暴跌1396點！聯電只排第2外資賣超第1是「它」4天狠砍9.89萬張 自由財經 期貨商論壇／台指期 買盤低接 udn 台股血崩1396點！兇手竟不是外資 葉育碩揭「自己人」狂倒貨 三立新聞",
+      "published": "Wed, 23 Dec 2026 12:13:04 GMT",
+      "display_time": "12/23 12:13"
     },
     {
       "source": "Google News Global",
-      "title": "外資平安夜前夕輸血百億！連4天撿便宜00712、單日敲進萬張 「2檔正2ETF」齊進補貨名單 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNU3ZwTktIdlVnU19MakFIeGk0eVprMEhRc196WW5yaVdkSlZpUXFhQ0FIdU04RlJ6UkZZS0pQbHIza1hZVlB0NTdNcWt3Vnp4dEt0SkFqRXg1OTRlUjJ6aEpzNFpLNzNfd2Q3ZmpUcTRHRVF0b1JOdnlIOV9QaUExX09la2hQTUk4ZW9UNEZsUVNaTFd6SmVROUVoYkltWmxadE5TcklvdkVsM2lwRW5IZVNWY2hnb0doOFp3UkNqd3FkdW40V25EXzE4V0tJQVVuamFBV3ZZc3plOWpOcFg3Y2J0bTdmelMzRHVKZTgySERZNjQtbENFMVY5eU1oWkJmbDhKVnYzUGNsTF91dDlCaTlwRjNhLXdxQnhJUi1qX0UyWVBocnIzYW1CM3BQRlhCX0wzaVhtRTFCQTJKOG9lbV9TaGx3dkdGM3dEOWVLWFl2cUp5MVVGUG1rcWM5SlJqbG0zcmtHVGxpWlUtWlRISDJMNDRqckViUE9NMlpLNXlnUHJnR091UDJFT0NmQ3lSamFoUjQzWVNkTGNyeVpFTHFIOVZKZ2RMX3d4SEpwTlByQ3NOZWRpdTVZd3RVb2xOVVFBQ0RnYUdyZjRKbEx2cDYtUU1KbEk?oc=5",
-      "summary": "外資平安夜前夕輸血百億！連4天撿便宜00712、單日敲進萬張 「2檔正2ETF」齊進補貨名單 Yahoo股市 外資趁低撿便宜！押寶名單「金」光閃閃 這「電子股」獲買2.7萬張成最愛 Yahoo股市 47萬股東笑了！0056棄嬰變外資新寵 「這檔」狂敲13.98萬張 自由財經 投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2% UDN 投信狂倒3金控39萬張！外資折價全接了「國家隊護盤名單也曝光」聯手內資搶這1檔通路股- 上市櫃 旺得富理財網",
-      "published": "Wed, 23 Dec 2026 14:15:00 GMT",
-      "display_time": "12/23 14:15"
+      "title": "克林伊斯威特（Clint Eastwood）生平：從「無名客」到美國影壇巨擘 - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QT1EtVS0tLURSXzZhU2ZURVdqTkp2emdwVGgzVHBCVUZLRmZfcjdpYl9EZElIU05udmZLTi1xQ3F6amlnMkI0T1U2MlZGZXRZVElvV1VoS2tuMW1NcnpORkhxWGEzS2vSAWxBVV95cUxQQXVPNzBoQ2NnUnpiNGRUZVNNQ3NQcUtkWkdYTGhFbk9BMjNVUVU3dEdEN2tMNUR0dlVZOWpndm9VRUhQOERhY0YtNnBvamZwY1A4UXhkMWNidHlQYTA2dEJrM3RHUDU0alUtVmg?oc=5",
+      "summary": "克林伊斯威特（Clint Eastwood）生平：從「無名客」到美國影壇巨擘 BBC 96歲克林伊斯威特死因曝光！女兒2個月痛失雙親 曬「手捧小貓照」揭父私下一面 Yahoo新聞 川普悼銀幕牛仔克林伊斯威特 盛讚為保守派思想發聲 自由娛樂 克林伊斯威特情史豐富 結婚2次、8名子女「生母不同」 中時新聞網 好萊塢傳奇克林伊斯威特逝世！用一生扮演硬漢，卻用電影教我們理解人性的脆弱 500輯",
+      "published": "Wed, 23 Dec 2026 09:13:10 GMT",
+      "display_time": "12/23 09:13"
     }
   ]
 }
