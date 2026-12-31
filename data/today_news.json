@@ -1,197 +1,29 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "news": [
     {
       "source": "Google News Global",
-      "title": "台積電昨日尾盤白拉了？封關日吐光35元還倒貼、市值失守56兆元 分析師仍看多 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNZ1BzdDVld0ZJcFVweDJ0U2lJeTh6ZHc1X1FOTTllNW1PYzROVHhGUk9tazl5VFIyOER3WGFaWnhGSWFLaGdXR3duSnZRSVM1S3dVVjVBakRlZmtzOUx4WFBqRzA3czVLWWwtYkV0VHJaTTJMYVh1UzR3UUNJcVJUVWpIdWRxZFJINkVfdHQ4bjlhd09ocHZqYjhMNWVtTWRsMjBZckRJZkZ1eVRsdTVMcjNHSFZyR0NWN1FLbVhLSl95enBpSHMxMlBHVVpKUHEwc1l5Vl9nMGpHUXlWZkhIMUxWeGxNX01XMjV6OWFYOUJuU2VZOVB2OVVNaS13QXZZSlBiaURaSUI0bkc5ZmRONFFNdnJKUXRoZTR6dUwzbVN5N211dkRPenNiUGVoZk5vQ1UtNEViUFduLTBRU3B4ZVlINE1iT1FPbmJEckZVbzVZZzgyXzRZc2VqSVBmRTFhOHZuUWMxWkFQQ0hiUEZGckN0ZlBMQm9qalR5SWJMX3lJcHJzN1FjOFMzMnBPYmM0YUlnd29IOW4tYW1kU09SUHZiZXlPbE5iRWZQdlRHN1BMV2Z1ZHBGYlpyR0lpNlM0YmtZRXE0UXQzWVJpM05mX2lqS0dFcVRnRmN0SUxqb1ZrVUlJZWlUUWhyTWRCdw?oc=5",
-      "summary": "台積電昨日尾盤白拉了？封關日吐光35元還倒貼、市值失守56兆元 分析師仍看多 Yahoo股市 台股早盤跌逾300點 台積電守住5日、10日線 資安股持續掀漲停潮 UDN 台股封關日夜盤跌720點 法人：台股震盪築底 ETtoday財經雲 台股快訊》2026封關日開頭不順！開盤下跌逾500點 | 下班經濟學 | 財經 風傳媒 台股盤前／美股連三黑、費半跌1.49% 台股今封關力守39K TVBS新聞",
-      "published": "Thu, 31 Dec 2026 01:25:57 GMT",
-      "display_time": "12/31 01:25"
+      "title": "美拿拉美、大陸拿台灣？克魯曼：川普這種交易的藝術讓中國賺爛| 美國攻打古巴| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15dmFtd012LW9uMDdaNWFJWkxoR0oxOXBGZThUVWdETVRBaGJHc1FzVklrUWh0am4tWGF1aWlkZXpDdDR1QmlwS0hYQUx6ZGdOajQw?oc=5",
+      "summary": "美拿拉美、大陸拿台灣？克魯曼：川普這種交易的藝術讓中國賺爛| 美國攻打古巴| 全球 UDN 川普打古巴是「一石二鳥」？ 總經學家：對台灣絕對是好消息 Yahoo股市 討好習近平？川普為何要說台灣屬於中國？ 天下雜誌 明年中共黨代會攸關第四任期！彭博分析習近平短期很可能先顧國內，不太可能立即攻打台灣| 國際中心| 新聞 風傳媒 劉必榮時間：美攻古巴恐成中國犯台藉口？即使川普不簽晶片法案仍生效、艾森科特訪美修補美以關係 Rti 中央廣播電臺",
+      "published": "Thu, 31 Dec 2026 14:41:53 GMT",
+      "display_time": "12/31 14:41"
     },
     {
       "source": "Google News Global",
-      "title": "【Follow法人】封關日外資提款台積電近78億元！聯電也遭調節 反手掃貨台新新光金逾5萬張 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOckxzX0puMElQSlJRY0p2SnNrOGVFWHRSYm96WWRSOXJpZEZuZjFsMHg0MmVnTzQtNHlZUDdhUjZYVG9zV1ZPS1hiVkpidW5sc1ZiVElSZTRPQjlZWEQtZE9jX3FTV3ZaUjBYb0p4OUpGcS1hQlRPdkdyUVFOZ296OVNHVGRJaUVHYi16SmdQLUNrZGFxSkZjZC0yRjQzSmNOd2x4VFo1T2tacGtyaFJGcE1lOWdlMVJhdU5kd3ZnaUpKeUNJWGYtUndMeDBrN002ZnNLcG1maXVpYjQ4SlhkNGVTREVEeXVmVmptZFRYYkxvWkg1R05QNGRIT2xSQUtpa3JNWHNRYUpHdWZNRXEyWUdIT2o3clloQmpmSFg4RHpGeEZBal94cV9uT3U1U2t1UVd3ZUc3eTI3VXB0VHNDdlRtOWZ5T0FzeDBWNFl6Nk9CQ0Z4UFFUZkl3bEliNjRQZnZjOF9RVEpOSzIyNkZSVWFDQ2Nwa1YxeFBkRzB0Q1ZoZ0pvNDBRN3pYNGYwRHlKY1gwXzVzenJTWEtWTmI5NGV6NGJLbHhidnY2RHhfQTlHOVJMU2ZGZExNaFEyQjZQUGpxYW5vSVo3eTRCLVRuaktlYmxOb0lUQ0xzX05CV2dHZkhLbGtRTGtMb0RfdzlHUW9YOUNiTGh6b1IxSWxsTXl3czhkNUt0eGZIM2l0OV9hLWNaTTZDWQ?oc=5",
-      "summary": "【Follow法人】封關日外資提款台積電近78億元！聯電也遭調節 反手掃貨台新新光金逾5萬張 Yahoo股市 【Follow法人】封關日外資提款214億元！連2賣近380億元 分析師：元旦後仍偏觀望 Yahoo股市 外資狂掃也照殺！國家隊封關日狂倒「這1檔」近9萬張又轉頭重壓這5金釵- 上市櫃 旺得富理財網 台股封關日外資減碼214億元全年賣超3.5兆元創紀錄| 股市要聞| 股市 UDN 72萬股東哭了！外資狠殺「這檔」逾3萬張 股價慘跌4.95% 三立新聞",
-      "published": "Thu, 31 Dec 2026 08:45:17 GMT",
-      "display_time": "12/31 08:45"
+      "title": "台股封關收黑、外資大賣214億！台新新光金逆勢獲敲逾5萬張稱冠「這檔金融」明年現金股利拚2元同入榜 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxONDdMMXhIbVF6VkMzeVgyNlhiLXlVQVhYQWoxYy1YbncwVXB1S0tJUU01LTUyNlpBX2tGcEpsME1UdWh3bzZTSTNKTkFxNjUtR2NaQ0pzbVJQeS0wLTFEcy1LV0paa2pLU0pTNTdqeTY5aHhESmxtZ21jdmxlN09hZWJLT09SYWlydmh0ckY4Z1dIeDZxQWNtcmpoRHRHREVCVDRadDlQTk5VMDNuVzVNZmpOTnNpYUo3d3V4aXlmRlFLREJLRC1iWWd4LVFfR3F4emxuX2FadkkybXVOM1Y2TDBCNDZ6a2FzT1pEc1h1Q2JWaWZFelV5aXh0QzhoLUVObmVNdElrRUEyUkdIRDhIbVdUb2swZWdvNHpBblhzaklDWFJIOWZHM1hDcWMza0V4MnBJaF9Gcmo2SGRWVU14WHpVYVhTSV9lX3lfUWNpZHJ5LTdKMDMxOFZEaHFfRWV5aHlINXB2bzQtcHpnc1BoWFUwVGZJNThKOWh5eTViR3JJT2g5UlVab1JFM2RKZDIzUnM5ZlM1ZGQ1YWtWN0pfUTd0bzBtY1k2WVJwcmxiZHZVQjBURDk5dnF4SHdpQzFHY2E5SnB5emc3bENtRFNaM0ZoMUczQmVWeUtybm9yU0JoR0JiSDJ5V3hfVUxWUDh3YVJUbzQwdnBVZGl2Ynp0ekhpOWhRNEYweFoyaW5vcG5FM0tFNDFaWjM3TElybUhYMFY3ZFhKMU9DQjZvVklva1ZmckRvT2FEM0ZLVDl3WWF3VDk1S0hB?oc=5",
+      "summary": "台股封關收黑、外資大賣214億！台新新光金逆勢獲敲逾5萬張稱冠「這檔金融」明年現金股利拚2元同入榜 Yahoo股市 【Follow法人】封關日外資提款台積電近78億元！聯電也遭調節 反手掃貨台新新光金逾5萬張 Yahoo股市 台股2026飆漲近萬點 2027挑戰連五紅 經濟日報 外資狂掃也照殺！國家隊封關日狂倒「這1檔」近9萬張又轉頭重壓這5金釵- 上市櫃 旺得富理財網 2026台股漲幅破3成 市場關注央行是否再升息 公視新聞",
+      "published": "Thu, 31 Dec 2026 12:15:00 GMT",
+      "display_time": "12/31 12:15"
     },
     {
       "source": "Google News Global",
-      "title": "特朗普簽署法律禁止中國電動車進口美國15年 - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03aG9hd2M2U2FSVTlGU0piTFVTSDZvMEppbVhUdVUtT3J2WDZlLXA4SGVXNzlmV1pRVVhfN1o3a2pkOVllUG9tRDBjZl8tRHk1Qm5sekV6NzctTENTbGdwRGFoVlVNbjDSAWxBVV95cUxOeHowcnNMekJSLU5faWZiVGhjUE05Y0pPQjdydUc0cEQ4dHlIaDFoOHVPdkxRRGYtVzhNZlBTNG8xMlBvbkR4Q1k1djV5ajZmWVg1SFIzVHlzT2o3ZmJ5R0NoVUpyS3ptUjFCcmY?oc=5",
-      "summary": "特朗普簽署法律禁止中國電動車進口美國15年 BBC 川普再簽新法案！全面封殺中國車進口「至少到2042年」｜全球最悲觀國家出爐！法國蟬聯榜首95%人嘆「糟透了」｜2026/12/31 中央社全球晚間新聞 中央社 CNA 一禁15年！川普簽了中國大陸汽車禁令美中貿易休兵再添變數| 全球財經| 全球 UDN 美中角力新戰場！謝金河示警　歐日車廠節節敗退 ETtoday財經雲 中國汽車在美國至少禁售至2042年！川普簽署跨黨派法案，並對精煉銅分階段加徵最高30%關稅 | BBC News 中文 | 新聞 風傳媒",
-      "published": "Thu, 31 Dec 2026 08:39:00 GMT",
-      "display_time": "12/31 08:39"
-    },
-    {
-      "source": "Google News Global",
-      "title": "12／31盤前｜資安火燒連環船 3檔強攻PQC 有料 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KNXBLRWxmTWlDN2dFZ2RPUzhOekVLX0ZVaVdsaXF6TDJDNE1vd1NQYTNQb0Q1cUR5LWhHRkdKZ3VIWWNFUzQ0UmRsQzhVSGJPOXQ5LXh0ZG05RVNkdW1J?oc=5",
-      "summary": "12／31盤前｜資安火燒連環船 3檔強攻PQC 有料 工商時報 誰在尾盤偷拉？台股成交量凍到今年次低！電子雙王救回3萬9、資安大軍漲停開趴｜Yahoo財經掃描 Yahoo股市 12月31日盤前／美債攀高、全球資安疑慮升溫 台股成交量不足阻礙續航力 經濟日報 盤勢分析》量能萎縮 挑戰4萬點差臨門一腳 自由財經 今日封關8成會漲？投顧跨年抱股名單一次看「3檔AI正規軍勇奪最高票」富邦金、南亞等低基期防禦股也入列- 上市櫃 旺得富理財網",
-      "published": "Wed, 30 Dec 2026 23:25:00 GMT",
-      "display_time": "12/30 23:25"
-    },
-    {
-      "source": "BBC Business",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "published": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "display_time": "12/31 07:20"
-    },
-    {
-      "source": "Google News Finance",
-      "title": "台股封關日！美股殺尾盤全線收黑 台指期夜盤挫720點 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0l4WXJiVFd3WWRRaFRfWnlDSXpMTmRUTVMtVUJ6YzFZbkJPSXlUS3RfSzFnY1B1QTMwVkp6d0FacE1yYmdMWkN2WEdiR2RpcHlHTk5yTG1YbHZDR3E1QUFOVEZ6T1JNclJmR29XSHlPcHgxV0ZwbmZKS1ZDcE04TXNB?oc=5",
-      "summary": "台股封關日！美股殺尾盤全線收黑 台指期夜盤挫720點 壹蘋新聞網",
-      "published": "Wed, 30 Dec 2026 23:12:00 GMT",
-      "display_time": "12/30 23:12"
-    },
-    {
-      "source": "Google News Global",
-      "title": "蘋果也吞了！傳同意三星行動DRAM漲價30% 明年Q1記憶體市況兩極化 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiY2tIdzBmbzZ5bnI2SXV1Qkx5UVNBSWdzdWZNenl2NmFiOS1lQzVNaE1VMTc0WVlnQTB6LXFYYkswOTY4ZXFyb2RXaTVVeE0?oc=5",
-      "summary": "蘋果也吞了！傳同意三星行動DRAM漲價30% 明年Q1記憶體市況兩極化 鉅亨網 華強北記憶體報價跳水 南亞科、華邦電、威剛等後市承壓 經濟日報 記憶體成本傳大漲三成 蘋果新機定價恐面臨調升壓力 Yahoo股市 2027年第一季DRAM合約價格漲幅趨緩，NAND快閃記憶體有降價趨勢 4Gamers 記憶體晶片現貨價跌近三成，消費者為何仍買不到便宜貨？ TechNews 科技新報",
-      "published": "Wed, 30 Dec 2026 23:11:32 GMT",
-      "display_time": "12/30 23:11"
-    },
-    {
-      "source": "Google News Global",
-      "title": "追到高爾夫球場！伊朗官媒發布「暗殺川普」影片 梅蘭妮亞也曾遭威脅 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNXNkdklDYlhpUzhuTDBiMEpTOVFGaGpsaDQyM3ZsSWQ2ZElUbWVLeFIyZTkwN3M2U3ROZVdzVWt6Nk1leFNlMUdtZWVsVUhyZkRDNVhpTUJ6Qk9xdktjWW9ITUNyQdIBa0FVX3lxTE5KS3VYNnNLTVJfaU5UeTNEOEtQVzYxOE90NUhndDEwTW9Gbkp2cHBWcndvRFlGZldOUER1UG5LajY4ZjJWUnVyZ0lSMjNma1JmSWpMM216X1ZFd1IySTRkOVdsUHJfQXlpWWFB?oc=5",
-      "summary": "追到高爾夫球場！伊朗官媒發布「暗殺川普」影片 梅蘭妮亞也曾遭威脅 自由時報 伊朗官媒發「暗殺川普」影片！　蒙面男尾隨至浴室開槍 ETtoday新聞雲 成頭號目標？伊朗官媒發「暗殺川普」影片 Yahoo新聞 伊朗官媒再發AI影片威脅刺殺特朗普 香港01 美伊戰爭︱伊官媒再發AI片 蒙面人潛白宮刺殺特朗普︱有片 singtao.ca",
-      "published": "Wed, 30 Dec 2026 23:06:10 GMT",
-      "display_time": "12/30 23:06"
-    },
-    {
-      "source": "Google News Global",
-      "title": "「豪豬法案」未涵蓋140億美元美對台軍售？ 國防部回應了 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rYU5PeGJjRlg4czZoVXNqM3FRQks4WEM2b0FKSFFlV1E3N1paWUhKWEgtLUs0blJib3JkYnNjbTQzc3lQUzdjUFFySzV2empNaGNxRFdoVUdGZmRHbGstOTFSeFAyVnM3X0HSAW9BVV95cUxNS1NxUWk5V0dMVTNRMThZem16bDYxc3BDZk1ISXc5ZHFFTVBtWkEyUUF6T0Q3UEhLZ3NZMW1kYjM0TndZNmVmN2dfdFRRZUdPTENPVUcxNG5HajZ3WGZZWmFRbTZTN3dEUXU1ZHB4ejg?oc=5",
-      "summary": "「豪豬法案」未涵蓋140億美元美對台軍售？ 國防部回應了 自由時報 川普簽署豪豬法案外交部：展現台美緊密安全夥伴關係| 政治 中央社 CNA 川普簽署豪豬法案　北京重彈舊調反對美台軍事聯繫 經濟日報 「豪豬」助「海鯤」！看懂門道 美鬆綁「第三方移轉」助台國防自主突圍 Yahoo新聞 特定對台軍售審查從30天縮短為15天！川普簽署「豪豬法案」，新法放寬盟友移轉美製裝備限制| 國際中心| 新聞 風傳媒",
-      "published": "Thu, 31 Dec 2026 06:50:18 GMT",
-      "display_time": "12/31 06:50"
-    },
-    {
-      "source": "Google News Global",
-      "title": "好消息！川普簽署「豪豬法案」了　加速對台灣軍售、審查期縮至15天 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fWmlENGFjel9GbjFZcm02WG80TzRWSE1MTWJuWGtldUpjQ1VkRXZkMVJZYkp1TUFfNkEyY2s1V2xrNkVqM05JX9IBTEFVX3lxTFBhLTRTb2Fnek9BaWNydXlCZ3pWVDJ2RWRfZkVkTnNablRoYWVORXN1ZktYeEU1VndpcFFPeUY5MG9ucGlYTFZGd2NUNTU?oc=5",
-      "summary": "好消息！川普簽署「豪豬法案」了　加速對台灣軍售、審查期縮至15天 三立新聞 川普簽了！豪豬法案加速對台軍售 外媒指武器未必更快到手 UDN 川普簽署豪豬法案加速對台軍售流程| 政治 中央社 CNA 2026/12/31 Rti精選新聞 Rti 中央廣播電臺 美國縮短對台軍售國會審查期！川普簽署「豪豬法案」等103項法案成法 | 國際中心 | 新聞 風傳媒",
-      "published": "Wed, 30 Dec 2026 22:36:00 GMT",
-      "display_time": "12/30 22:36"
-    },
-    {
-      "source": "Google News Global",
-      "title": "川普剛喊「台灣晶片中國造」隔天轟古巴！CNN揭北京真實想法 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPRDZOQy1kXzB3cFVLU2hSSTBFakl2VUtfczVYMGtuQ2VRdDdQVkFtMGQ0VDRqSjVvU3VvZU41M0VHQlVzT2VyUFB4UU5VTG8wdHY0TDBUVjBNZVpxaVVLV2pQVjg5cUpMX3N5d3N6UVVHSnloekNRYlNqWjgwVVFKVnl4cnhyLWEzQURkbWd3MVhGaERPbnFuSXZobWYxRHBrcGNMXzBFZWlEUm1EUi04ZjBYQTBoVXhLTGdTSmNZUjN5WVlXTm1RQ3NLT2pYVXBPNnVvOHVJUkN6SFJMWW5PNzhwckxMZ0M0akpMNnhrN0xOMDhaM2NLVEZBcE10elFlMmFlenpfMGZXa0h6dUFsa3F6cFdfNFU1YW90eXlNcjFUY3RTM3phdUtwTjNWYnREVHYySjJtY0l0T3JGZy1jd1JjYjNyNTlENHVIdDM1aEJIWENLeGs3QXU1Z0dMMEF4OTVleEQyc1NBU3NMcDc4?oc=5",
-      "summary": "川普剛喊「台灣晶片中國造」隔天轟古巴！CNN揭北京真實想法 Yahoo新聞 川普拒簽晶片法案，揭開2027美中台新局：從黃豆訂單到寫在中國括號裡的台灣 TNL The News Lens 關鍵評論網 川普若「賣掉台灣」下場多慘？趙曉慧兵推4大代價：燒掉數兆美元印鈔機 Yahoo新聞 影／視台灣為麻煩？美專家：川普親口說若中共犯台「美國什麼也做不了」 UDN 川普稱中國攻台美國恐無能為力！葉耀元提3點分析：看美國做了什麼 自由時報",
-      "published": "Wed, 30 Dec 2026 22:14:00 GMT",
-      "display_time": "12/30 22:14"
-    },
-    {
-      "source": "Google News Global",
-      "title": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UGs5THU2ektsTzhIYVB1VGRLcklSZUlhREVXZ01WeEJ4VVRFZ2xyN0dYbnlWT3J3VHNkUmtQaXdOVGtRZ1lCS3BpSm9KVmVUMjZXNkMybVdmY2pKanAw0gFkQVVfeXFMTlN2czJqaVpLUEN6dWRORW1FNlhZZkphSXR2Y3kzOHZDeHhIbHR0Z0kwSFI3VVoyQzRINkwycjlhQklCV0FaY3YzbWxoNzdxNlNjLXFRdjZvUlNET2NVSWJfbFU3NQ?oc=5",
-      "summary": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫 自由財經 《美股》Fed偏鷹、SpaceX摔拖累那指資安股逆漲- 新聞 MoneyDJ理財網 美股聖誕行情告急 聯準會放鷹引發三大指數週三尾盤跳水 Yahoo股市 Fed好鷹AI利空連環爆美股連3倒道瓊失守5萬點台指期夜跌720點 - 國際 旺得富理財網 Fed再升息陰影罩美股…道瓊跌近500點、輝達跌2.5% 資安股逆勢大漲| 全球財經| 全球 UDN",
-      "published": "Wed, 30 Dec 2026 22:02:11 GMT",
-      "display_time": "12/30 22:02"
-    },
-    {
-      "source": "Google News Finance",
-      "title": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經 - NOWnews今日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvVktia3JGdmNfc3NIYlJmc1hfTDhpQkpPZUJWdExXWEtGZ0xMTEhzTlBNdExXd3NjcE9ZUTkzY1ZxZmdCV2lULWh4dFY?oc=5",
-      "summary": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經 NOWnews今日新聞",
-      "published": "Wed, 30 Dec 2026 22:00:00 GMT",
-      "display_time": "12/30 22:00"
-    },
-    {
-      "source": "Google News Global",
-      "title": "外資賣超3.4兆沒打趴台股！杜金龍點名「2檔潛力股」喊明年衝53K 曝大盤已見1訊號 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNcGNqZVBORGVqTkU0eXR4cnVEMjZqck5WZWYtMDFJMWpFSldHV2Y5SDRDcFpZME5QY1k4VjZnNFU0TU9CUGhZb1Y0OTg3Vk5Jd25NemgtaTlQRHZXbTRwakw5SXpXcENkUXA2MUhOem9uQVpqYmRnX2xneVBTb2tnVGp1bzBqV3J4VkpBMnB3N3dUYnhuZFE3LVE3ckh2a2R0Znp1V2s2dHVzUDJTRm1EdVlLQllzLVNLeU5PQ0Y5b1NRdUwwZThzbmNIM1FmNktGZWY5aVdpUHdCQjg4Tkg1RVdONUJOMXBfTVpWNlEzSGlaenFxM3JfVWhoRXhGbnRYZWg2V3FNOFVDeVZOdkxwZUVfVC1vbVNBWlBNMzlMQ0luMEFEZHkyRHF4Uk5rZUxYSzd3T3NPbjc0dnUydzBIdENQWFo2RGcxdWc0YV9aODhPd21VYTRtajBkbDdPYi1ESHYwVElWTTdabjhiXzQ3Snh3VF9oV3Q2eXFQcg?oc=5",
-      "summary": "外資賣超3.4兆沒打趴台股！杜金龍點名「2檔潛力股」喊明年衝53K 曝大盤已見1訊號 Yahoo股市 104萬受益人爽翻！阮慕驊喊「這黑馬ETF」報酬率飆40%...比0050、006208更有料2027台股交戰守則曝光 Yahoo股市 台股一度狂飆近5萬又重摔！2027「高手盤」怎麼買？ 　專家曝「 核心+衛星」穩健布局 ETtoday財經雲 2026封關日收黑！「政府外包概念股」成唯一亮點 2027年能先蹲後跳衝6萬？專家：抱緊雙雄最穩 旺得富理財網 抗震迎新局 國泰投信：2027年建議這三大投資策略 UDN",
-      "published": "Thu, 31 Dec 2026 05:15:53 GMT",
-      "display_time": "12/31 05:15"
-    },
-    {
-      "source": "Google News Global",
-      "title": "伊朗再威脅暗殺川普！官媒播他浴室遇刺影片| 中東戰火連綿| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ybk9MVjVoeTBwczZydk5UNHY1Q2R1NFlhVWE3Nm5NbEhqNmVoNWJJX0hNMnMzblhqMnpOY2ZjWFdoWHNpVmxMcHZSVC1IZnhhbzlB?oc=5",
-      "summary": "伊朗再威脅暗殺川普！官媒播他浴室遇刺影片| 中東戰火連綿| 全球 UDN 伊朗官媒再發AI暗殺川普影片！浴室開槍畫面曝光 威脅延燒至全家 | 國際要聞 | 全球 NOWnews今日新聞 伊朗送川普新年禮？官媒發「暗殺川普」影片 嗆：我們近在咫尺 TVBS新聞 伊朗再發AI影片：特朗普遭蒙面人暗殺 中國評論新聞 川普小心了？伊朗官媒發「暗殺」影片 東森新聞",
-      "published": "Thu, 31 Dec 2026 04:06:15 GMT",
-      "display_time": "12/31 04:06"
-    },
-    {
-      "source": "Google News Global",
-      "title": "(影) 川普召開國安內閣會議 盧比歐籲古共「達成協議」傳將恢復卡斯楚家族統治 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPOFdUM0RIVkJVdjAzczhINDFRekZXdlFOMXdPLWQyTlphcFdmRHlMTmVUYVZVWFZaV0NqeFMtZ0VFaTF6S1NDVm93UHl1RWpwMmlkcEprZmU3MnFJWFMtXzV5cnlDaEpkWmNZQnpISGlSYWwxUGQybjVidjV4ZWp5N1NRZmtXOEJRMjFGcHZ2Zkh1cHZDTEE2MWhtMFI3YVhZY0toN1UxN1lQREJkUTczTjM4aTg1SXpjYjNSTFZrb1pIdFpsQ1M2RUtWdk5Dcm8xaW9hVjU2SkR1bGIwMGQxTUxPelREV2UybUxuSzcwV1ZxbGhURm5IMURrSEg2S0pRYlBmU1U4N01zSXBrSElDRmhsTElzeUpBT2gyUHVSTXVaVUt1Tmg2dHRfSk1HUEY2Z1lIeTFUWFVrcXBHbHhyWlktc0VmLXV1RDd5Z1FjMVJ0SFQ2RVFfckt2azBiT0x1Uk1Wd09yOUVlbzc5MlZGbEM2dVgzZ0NkeG1SbnVOX2VBMDc3X1NjSzVXcEptcDRJVFNwcnhxUHlzYm9qcm9qbkNfOU00dkNOb1FmcDFUNjYyY0dpRXp2NzZkbUF2NXg4N0lrOWZXc0hXRW02MGlLcjVTMEd4SUpm?oc=5",
-      "summary": "(影) 川普召開國安內閣會議 盧比歐籲古共「達成協議」傳將恢復卡斯楚家族統治 Yahoo新聞 一海之隔兩樣情 古巴人的家國難題 Yahoo 民主黨擬擋川普對古巴用兵 學者：中國仍憂西半球勢力受挫 Rti 中央廣播電臺 從古巴到台海：川普說台灣屬於中國，北京也沒全當真 天下雜誌 拉美盟友晚宴聚焦古巴出現雜音！巴拿馬關切美方動武| 美國攻打古巴| 全球 UDN",
-      "published": "Thu, 31 Dec 2026 04:04:05 GMT",
-      "display_time": "12/31 04:04"
-    },
-    {
-      "source": "Google News Global",
-      "title": "台股211萬人消失！散戶曝慘況「都套在山頂」：連0050都套牢 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wMGx6aTFoUWpidHcybTFFMUplX2FLMEF4YjlETGkwaUhZZFBjdDlMLWxzN25MZmxuVkV4alhaTlBNdF9WcE5PaXVLRDdfUFN4VHfSAVBBVV95cUxOc2ZYVG85Zk44dkt0TG1GSXRfMGZYZ0dab0trb25qUmNkLUNqNGFUTldSdDlpc0RiR0VydWNpY0w0WUlkeWxHMVhyVVV4U3pUQQ?oc=5",
-      "summary": "台股211萬人消失！散戶曝慘況「都套在山頂」：連0050都套牢 ETtoday財經雲 台股211萬人全消失？散戶曝「都被套牢」內幕全說了 Yahoo股市 國安基金點火沒人跟！交易人數剩69.5萬、較高峰少211萬，散戶不是消失是全被套 玩股網 散戶銳減211萬人！ 專家反笑了：財神爺送錢來 東森電視 台股交易人數驟減211萬人⋯股民不玩了？網揭慘況：都套在山頂沒錢買| 股市要聞| 股市 UDN",
-      "published": "Thu, 31 Dec 2026 03:59:00 GMT",
-      "display_time": "12/31 03:59"
-    },
-    {
-      "source": "Google News Finance",
-      "title": "28家投資機構看2027！台股更受青睞 AI藏最大黑天鵝 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeU56Q3R6SWpVanNnZGFqbGJSMU9UVnNiTU1jUndRYmZvLVAyd2diRWdyNEtFdUVzVTV1ekpQZGtSWTM0bmNySzMzN3d1NWRPeXZJbmt4X3hjTjM0ZElmemd5RWM2NlR0d1FLVDBUMnhMQUhDNFc3aFVhbFZCd1NjanJB?oc=5",
-      "summary": "28家投資機構看2027！台股更受青睞 AI藏最大黑天鵝 壹蘋新聞網",
-      "published": "Wed, 30 Dec 2026 17:00:00 GMT",
-      "display_time": "12/30 17:00"
-    },
-    {
-      "source": "Google News Global",
-      "title": "中國侵台恐撼動全球市場 分析師：美缺晶片GDP將減6.6個百分點 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pRS1KVXVZOUdQSFdING5WNmVBa1FVU01nWk00MzFmWDJFYVJMdXVZd2I3UGFWdXZobm9wVS1KLWhIUjUwRTlKMllsMndoclRRR3pETkZLcG5ZSTg2a2pR0gFkQVVfeXFMUDFrOENJSkRFTFBvUEIzbnBoYmw3VlB3Vk1WTTdNRWVXS2poY2pyYW95Z2ZsdDRjUEZmb1RQYzVzVUFrelNiN2c2UXpjYW1KZXY5OFBQNjlITUh2Q2h1eTFjczctNg?oc=5",
-      "summary": "中國侵台恐撼動全球市場 分析師：美缺晶片GDP將減6.6個百分點 自由財經 川普稱台灣太遠「無能為力」 分析師：中國奪台 美AI努力全泡湯 自由財經 拒簽晶片法憂引爆大戰！川普脫口「台灣屬中國」 專家揭斷鏈危機 Yahoo新聞 川普拒簽晶片法案，揭開2027美中台新局：從黃豆訂單到寫在中國括號裡的台灣 TNL The News Lens 關鍵評論網 影／視台灣為麻煩？美專家：川普親口說若中共犯台「美國什麼也做不了」 udn",
-      "published": "Wed, 30 Dec 2026 15:41:09 GMT",
-      "display_time": "12/30 15:41"
-    },
-    {
-      "source": "Google News Global",
-      "title": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SblJMNnZrZ1JZcmlqWDdDdWtYSGtsbnVGWm5sOVl4Q29sakhFR3lsWG1IZ3ozZ1EwM3NpNms0VG5zdnNZZ25pV0xtZEp2QjQ?oc=5",
-      "summary": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed 鉅亨網 美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ Yahoo股市 多頭氣盛 台指期夜盤黑翻紅 udn 台指期夜盤39K震盪美股開盤漲跌互見靜待Fed會議紀要- 國際 工商時報 美股開盤／4大指數漲跌互見！台積電ADR升1.64%、台指期夜盤守住39K 三立新聞",
-      "published": "Wed, 30 Dec 2026 14:38:00 GMT",
-      "display_time": "12/30 14:38"
-    },
-    {
-      "source": "Google News Global",
-      "title": "「極度失望」還是「充滿期待」：美國民眾如何看待特朗普轟炸古巴？ - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41QnlGQkZ3YlBEbE4zUWs3UTFvS2ZzX1JfYXpTQmZMb1JhU0tvaXhIT0VRbF9ua0xRanRsMzMxMGFyZmpHclQwNVdCRGVTTXpjdW9WZzd3Q3hZUzE1clZZVTI5N1FFekHSAWxBVV95cUxQdTFSUzloQUxfTkc5N1ZacFBGeW5KQkpYUG9LQXJBVFJTelFrR0JDNWd5RkJiUUxpSUlORko0SDNNeXhGQ2M0R0JxeXFoYlRUN1BKNk83dGlpZjc5Vkx4aVhBckwydmt1d0VLamQ?oc=5",
-      "summary": "「極度失望」還是「充滿期待」：美國民眾如何看待特朗普轟炸古巴？ BBC 川普被告知：伊朗向古巴交付無人機 「海湖莊園」是潛在目標 鉅亨網 CIA情報不支持川普！CNN指古巴自製無人機飛不到美國本土 揭照片來源 UDN 石油禁運加上制裁 古巴軍方銀行瀕臨瓦解 自由時報 從古巴到台海：川普說台灣屬於中國，北京也沒全當真 天下雜誌",
-      "published": "Wed, 30 Dec 2026 10:57:41 GMT",
-      "display_time": "12/30 10:57"
-    },
-    {
-      "source": "Google News Global",
-      "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？ - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tT0o2WEF3c2xVQXVRZkUwSjdyZXdIMl9aRWwxVzIxMldFYmVOSzdOQmUwWld6eUNCT1BoMjZ2UHZ4U0JiRUNEVDlyaDc2bjVfY2Z4MzVrOUVoSy1Wc0ktM2dDSFQ3Z0k?oc=5",
-      "summary": "美國突襲委內瑞拉經驗為何難以沿用到古巴？ BBC 川普剛喊「台灣就是中國」隔天轟古巴！CNN曝北京真實想法 自由財經 1分鐘看世界／美國攻擊 原物料概念股飆漲 投資人押注古巴制裁有望解除 經濟日報 美洲之盾峰會 拉美領袖齊挺川普 中央社 CNA 美襲古巴》英法也不挺美打古巴在安理會遭孤立- 國際 工商時報",
-      "published": "Wed, 30 Dec 2026 08:41:36 GMT",
-      "display_time": "12/30 08:41"
-    },
-    {
-      "source": "Google News Global",
-      "title": "杜金龍看2027台股 衝53K小心大修正 只留「3檔龍頭股」 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNM25LeG5ZMkY3ZllON3Q0ZTdYODBtMk5iMXhfYjJlTlRLVWJ3U0ZWR2oyQnR3QjhQSEhQVkc4b1B5c2hhczNRYjVTaWkzd1h6SG9oclV5UF9NeDJlUWl4RjBJUGVyWUxVXzloNE03Z1VQQUhHVEN1TVYzSGxKVUhxalFZVTctbS1CTjdSQkxwQWNSQTlnOU41NHdpaHZKWGtZUnJUMjFmU2NEYkJJdm9Ja2YtbTBSb3Z4QUpvZVdVX1I4RWZkYjBBcDVZQjBSSGZBWWYzN1cxeThyMlhBWVd3R1FUU2JlejhYU280RXQ3THp0dVVSeFZSSlFyejVacGdwQTdIbnprelRMOHhSanBRVzJFYndORlpXVEFsdk5ZSXQ0Y2JsSHo4cnlOaUhxMjZjYjE5ZW5hN0dxcEV6VUJhU3NR?oc=5",
-      "summary": "杜金龍看2027台股 衝53K小心大修正 只留「3檔龍頭股」 Yahoo股市 別再買重複的ETF！阮慕驊：「明年天崩開局」反而是好事 東森電視 2027投資不單押 國泰投信：「2股債基金＋2台股ETF」 Yahoo新聞 2027年第一季台股展望：短線震盪整理，AI長線成長動能支撐台股表現 鉅亨網 影音／台股Q4上演雲霄飛車行情 2026封關倒數衝刺? TVBS新聞",
-      "published": "Wed, 30 Dec 2026 03:22:10 GMT",
-      "display_time": "12/30 03:22"
-    },
-    {
-      "source": "Google News Global",
-      "title": "川普下令攻打古巴！王毅「一句話」藏玄機　外媒揭中國背後盤算 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oZ1hZU3hoa1BsWWMwM0t2dmJETDFiTzhwTkQ3VE9yX3RBRVZPVUs2VHlsZHJkTllYSWw0QmhIWUVwQkNpWXRBaNIBTEFVX3lxTE1jNHU4T3V4UWtobERyb0cycUNrN2s5MDNuUjdScHFCbElkaHVBdzFhN0Z1b3JmRlZhdmhkR2pGb0swa0ctMk40dlEyaTk?oc=5",
-      "summary": "川普下令攻打古巴！王毅「一句話」藏玄機　外媒揭中國背後盤算 三立新聞 不是雅爾達會議王毅：中美俄元首會晤塑造大國關係新典範- 兩岸 工商時報 回顧年度外交王毅：堅持敢鬥善鬥- 兩岸新聞- 旺報 中時新聞網 王毅在2026年國際形勢與中國外交研討會上的主旨發言（全文） 中國評論新聞 王毅譴責美襲古巴又讚中美關係路透：顯示中國對古巴支持有限| 兩岸要聞| 兩岸 udn",
-      "published": "Wed, 30 Dec 2026 00:05:00 GMT",
-      "display_time": "12/30 00:05"
+      "title": "HTC U23 Pro出清價6990元 8GB記憶體搭256GB容量、1.08億畫素主鏡頭 #備用機 (255291) - Cool3c",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NSU9leC1zbnhMeWFfVjdrYVJiU1ZhSW44V2FSLVBrbXVKeThVd254Nng0RUxsWDh3Qkllem51N2tpOVQxaXlpOEJDWXJsQQ?oc=5",
+      "summary": "HTC U23 Pro出清價6990元 8GB記憶體搭256GB容量、1.08億畫素主鏡頭 #備用機 (255291) Cool3c",
+      "published": "Thu, 31 Dec 2026 09:03:00 GMT",
+      "display_time": "12/31 09:03"
     }
   ]
 }
